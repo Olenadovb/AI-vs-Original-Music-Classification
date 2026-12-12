@@ -1,0 +1,2 @@
+metric,estimate,ci_lower,ci_upper,bootstrap_unit,n_bootstrap
+Suno Unknown Recall,0.44921875,0.38671875,0.51171875,64 unique MusicCaps prompts,3000

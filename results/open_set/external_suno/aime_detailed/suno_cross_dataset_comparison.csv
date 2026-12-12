@@ -1,0 +1,4 @@
+dataset,model,n,unknown_recall,known_vs_unknown_auroc
+SunoCaps,Suno v3 (documented),256,0.44921875,0.8697076303680983
+AIME,Suno v3,150,0.26666666666666666,0.7552621676891615
+AIME,Suno v3.5,150,0.4066666666666667,0.8297177914110428

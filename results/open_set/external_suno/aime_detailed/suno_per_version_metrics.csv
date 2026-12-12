@@ -1,0 +1,3 @@
+source_dataset,model,n_unknown,detected_unknown,unknown_recall_fixed_threshold,known_test_n,known_false_rejection_fixed_threshold,known_vs_unknown_auroc,known_validation_threshold
+AIME,Suno v3,150,40,0.26666666666666666,4075,0.04785276073619632,0.7552621676891615,0.0212266554666076
+AIME,Suno v3.5,150,61,0.4066666666666667,4075,0.04785276073619632,0.8297177914110428,0.0212266554666076
