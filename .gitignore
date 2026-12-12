@@ -243,3 +243,9 @@ models/*
 
 #vscode
 .vscode
+
+# Open-set: detailed predictions and intermediate scores
+results/open_set/unknown_detection/unknown_detection_test_predictions.csv
+results/open_set/follow_up/muq_lr_logo_novelty_scores.npz
+results/open_set/external_suno/known_test_predictions.csv
+results/open_set/external_suno/known_prompt_audit.csv

@@ -1,0 +1,401 @@
+sample_id,model,prompt_id,source_file,aime_id,description,row_index,novelty_score,forced_prediction,detected_unknown,predicted_open
+aime_05001,Suno v3,144bf2d417dd3f89,data/train-00019-of-00210.parquet,5001,"""ambient, blues, piano""",26,1.5748319759367746e-08,MusicGen_medium,False,MusicGen_medium
+aime_05003,Suno v3,afaaa4aca908d916,data/train-00019-of-00210.parquet,5003,"""ambient, calm, happy""",28,1.4361593914102855e-08,MusicGen_medium,False,MusicGen_medium
+aime_05010,Suno v3,98f2cbe019bdc693,data/train-00020-of-00210.parquet,5010,"""ambient, chillout, soundtrack""",4,2.330557968832636e-11,MusicGen_medium,False,MusicGen_medium
+aime_05012,Suno v3,1b9e834efe8ed5bb,data/train-00020-of-00210.parquet,5012,"""ambient, dance, synthpop""",6,1.4435119766176285e-12,MusicGen_medium,False,MusicGen_medium
+aime_05016,Suno v3,93e4f1fbb4d007da,data/train-00020-of-00210.parquet,5016,"""ambient, experimental, trumpet""",10,0.00012736673360269624,MusicGen_medium,False,MusicGen_medium
+aime_05018,Suno v3,6b121a98dca81a3c,data/train-00020-of-00210.parquet,5018,"""ambient, holiday, christmas""",12,0.0036243309764558695,MusicGen_medium,False,MusicGen_medium
+aime_05019,Suno v3,39908b38ce09fcee,data/train-00020-of-00210.parquet,5019,"""ambient, idm, electronica""",13,0.0013971303972504234,MusicGen_medium,False,MusicGen_medium
+aime_05020,Suno v3,b99003639693aa3b,data/train-00020-of-00210.parquet,5020,"""ambient, jazz, progressive""",14,1.2115775049892363e-10,MusicGen_medium,False,MusicGen_medium
+aime_05023,Suno v3,8805c3966ccd0753,data/train-00020-of-00210.parquet,5023,"""ambient, newage, soundtrack""",17,4.763044668976146e-05,MusicGen_medium,False,MusicGen_medium
+aime_00501,MusicGen Medium,f13781fc1609ca32,data/train-00023-of-00210.parquet,501,"""classical, easylistening, soundtrack""",25,1.6469671417773668e-06,MusicGen_medium,False,MusicGen_medium
+aime_00503,MusicGen Medium,764187647b17151d,data/train-00023-of-00210.parquet,503,"""experimental, hardrock, electricguitar""",27,0.0014779898006312964,MusicGen_medium,False,MusicGen_medium
+aime_00510,MusicGen Medium,c48d9a85c607dbe1,data/train-00024-of-00210.parquet,510,"""jazz, guitar, organ""",3,1.3322676295501878e-15,MusicGen_medium,False,MusicGen_medium
+aime_00512,MusicGen Medium,35429c542cc239e5,data/train-00024-of-00210.parquet,512,"""techno, keyboard, bass""",5,6.04500893786053e-11,MusicGen_medium,False,MusicGen_medium
+aime_00523,MusicGen Medium,f020b7de3ac5b87b,data/train-00024-of-00210.parquet,523,"""pop, world, african""",16,5.485977280894616e-06,MusicGen_medium,False,MusicGen_medium
+aime_00531,MusicGen Medium,b8fb70ab37de3280,data/train-00024-of-00210.parquet,531,"""ambient, experimental, orchestral""",24,5.457271967657107e-09,MusicGen_medium,False,MusicGen_medium
+aime_00534,MusicGen Medium,a481aa5e92e39448,data/train-00024-of-00210.parquet,534,"""classical, orchestral, christmas""",27,2.3274512650495183e-08,MusicGen_medium,False,MusicGen_medium
+aime_00564,MusicGen Medium,c28fe31c952a4342,data/train-00025-of-00210.parquet,564,"""easylistening, soft, happy""",26,2.1147528173059982e-11,MusicGen_medium,False,MusicGen_medium
+aime_00569,MusicGen Medium,c6bc677e5ff574e3,data/train-00026-of-00210.parquet,569,"""electronic, strings, cello""",0,3.136291226724097e-11,MusicGen_medium,False,MusicGen_medium
+aime_00571,MusicGen Medium,77d514d40fe859ec,data/train-00026-of-00210.parquet,571,"""electronic, trance, keyboard""",2,0.00023832860895034447,MusicGen_medium,False,MusicGen_medium
+aime_00574,MusicGen Medium,1b301934ef914db7,data/train-00026-of-00210.parquet,574,"""folk, celtic, harp""",5,1.4477308241112041e-13,MusicGen_medium,False,MusicGen_medium
+aime_00577,MusicGen Medium,54145d317b4ac4e9,data/train-00026-of-00210.parquet,577,"""chillout, world, oriental""",8,6.118432100743476e-06,MusicGen_medium,False,MusicGen_medium
+aime_00578,MusicGen Medium,953d768d3baaec80,data/train-00026-of-00210.parquet,578,"""rock, classical, folk""",9,4.3130813509484334e-05,MusicGen_medium,False,MusicGen_medium
+aime_00585,MusicGen Medium,9ddca8581aca0dab,data/train-00026-of-00210.parquet,585,"""classical, choir, christmas""",16,0.08551389808615173,musicldm,True,Unknown
+aime_00594,MusicGen Medium,f570c8391da86400,data/train-00026-of-00210.parquet,594,"""chillout, world, guitar""",25,3.2256161730526145e-07,MusicGen_medium,False,MusicGen_medium
+aime_00602,MusicGen Medium,6b121a98dca81a3c,data/train-00027-of-00210.parquet,602,"""ambient, holiday, christmas""",2,2.7844972596002826e-05,mustango,False,mustango
+aime_00605,MusicGen Medium,3a0cb3597cea0fe4,data/train-00027-of-00210.parquet,605,"""electronic, lounge, jazz""",5,1.4098848033494704e-07,MusicGen_medium,False,MusicGen_medium
+aime_00625,MusicGen Medium,b9f9afb8cb017cd2,data/train-00027-of-00210.parquet,625,"""world, trance, classicalguitar""",25,0.0006373223017487328,MusicGen_medium,False,MusicGen_medium
+aime_00656,MusicGen Medium,b3d1f79b5c1fb606,data/train-00028-of-00210.parquet,656,"""orchestral, blues, violin""",25,6.8833827526759706e-15,MusicGen_medium,False,MusicGen_medium
+aime_00674,MusicGen Medium,9ed4df9ceeda78b6,data/train-00029-of-00210.parquet,674,"""electronic, funk, ambient""",12,1.6342236897060047e-08,MusicGen_medium,False,MusicGen_medium
+aime_00686,MusicGen Medium,1a8cd5752159f105,data/train-00029-of-00210.parquet,686,"""pop, easylistening, lounge""",24,8.543084950574098e-08,MusicGen_medium,False,MusicGen_medium
+aime_00695,MusicGen Medium,1c03b63f5036c2b1,data/train-00030-of-00210.parquet,695,"""ambient, synthesizer, strings""",2,3.3539871595600346e-06,MusicGen_medium,False,MusicGen_medium
+aime_00710,MusicGen Medium,e1ef96558b80b189,data/train-00030-of-00210.parquet,710,"""experimental, dark, viola""",17,1.4362898648201394e-08,MusicGen_medium,False,MusicGen_medium
+aime_00712,MusicGen Medium,e3eba497fd9b9863,data/train-00030-of-00210.parquet,712,"""ambient, chillout, downtempo""",19,3.0749180979228186e-11,MusicGen_medium,False,MusicGen_medium
+aime_00781,MusicGen Medium,9a85292e79ed48ed,data/train-00032-of-00210.parquet,781,"""electronic, ambient, chillout""",26,0.012825238364625124,audioldm2,False,audioldm2
+aime_00817,MusicGen Medium,fa5a1720af8a652d,data/train-00034-of-00210.parquet,817,"""ambient, experimental, voice""",0,1.7764012483212355e-11,MusicGen_medium,False,MusicGen_medium
+aime_00834,MusicGen Medium,00d12359a3372744,data/train-00034-of-00210.parquet,834,"""pop, keyboard, violin""",17,0.029461188168574015,mustango,True,Unknown
+aime_00835,MusicGen Medium,e54dbe86062965c7,data/train-00034-of-00210.parquet,835,"""easylistening, medieval, harp""",18,2.401802060125746e-06,MusicGen_medium,False,MusicGen_medium
+aime_00837,MusicGen Medium,cd474b1352f57501,data/train-00034-of-00210.parquet,837,"""triphop, experimental, progressive""",20,3.944888860019091e-11,MusicGen_medium,False,MusicGen_medium
+aime_00857,MusicGen Medium,0842eeaadd740136,data/train-00035-of-00210.parquet,857,"""pop, industrial, latin""",9,1.7506017139012897e-05,MusicGen_medium,False,MusicGen_medium
+aime_00862,MusicGen Medium,b934749a9aaeca37,data/train-00035-of-00210.parquet,862,"""electronic, easylistening, house""",14,3.7414515929867775e-11,MusicGen_medium,False,MusicGen_medium
+aime_00872,MusicGen Medium,54774f3cadfcbcf0,data/train-00035-of-00210.parquet,872,"""electronic, triphop, guitar""",24,0.0,MusicGen_medium,False,MusicGen_medium
+aime_00875,MusicGen Medium,fd275f110e3d4c77,data/train-00035-of-00210.parquet,875,"""soundtrack, voice, keyboard""",27,3.74812608727737e-08,MusicGen_medium,False,MusicGen_medium
+aime_00878,MusicGen Medium,216ca551783203c7,data/train-00035-of-00210.parquet,878,"""electronic, dubstep, happy""",30,0.040617239738546806,MusicGen_medium,True,Unknown
+aime_00885,MusicGen Medium,4e6e1a8113d64eeb,data/train-00036-of-00210.parquet,885,"""metal, rock, funk""",6,7.558398351648066e-13,MusicGen_medium,False,MusicGen_medium
+aime_00889,MusicGen Medium,d3341aa30f09612d,data/train-00036-of-00210.parquet,889,"""metal, rock, soundtrack""",10,3.2096066540754364e-05,MusicGen_medium,False,MusicGen_medium
+aime_00895,MusicGen Medium,95ccee5f8429bc51,data/train-00036-of-00210.parquet,895,"""ambient, orchestral, drums""",16,2.434255142680364e-06,MusicGen_medium,False,MusicGen_medium
+aime_00907,MusicGen Medium,27d00a5ffed37fae,data/train-00036-of-00210.parquet,907,"""world, orchestral, percussion""",28,2.220446049250313e-16,MusicGen_medium,False,MusicGen_medium
+aime_00909,MusicGen Medium,a173148dc59fc3b7,data/train-00036-of-00210.parquet,909,"""classical, techno, experimental""",30,5.266389546676464e-10,MusicGen_medium,False,MusicGen_medium
+aime_00910,MusicGen Medium,72a3052a3c00a43c,data/train-00037-of-00210.parquet,910,"""classical, ambient, chillout""",0,4.6328804015338676e-08,MusicGen_medium,False,MusicGen_medium
+aime_00916,MusicGen Medium,c3a33718bb39cba4,data/train-00037-of-00210.parquet,916,"""downtempo, triphop, breakbeat""",6,2.1933765914639025e-10,MusicGen_medium,False,MusicGen_medium
+aime_00941,MusicGen Medium,a361cb2d63cf4758,data/train-00038-of-00210.parquet,941,"""ambient, chillout, hiphop""",0,0.0033548194036628898,MusicGen_medium,False,MusicGen_medium
+aime_00951,MusicGen Medium,8cd1ed2a93b6869d,data/train-00038-of-00210.parquet,951,"""electronic, ambient, soundtrack""",10,1.1961538426419338e-09,MusicGen_medium,False,MusicGen_medium
+aime_00962,MusicGen Medium,eaca12bcbb53ea9d,data/train-00038-of-00210.parquet,962,"""metal, ambient, oriental""",21,8.22319268234395e-09,MusicGen_medium,False,MusicGen_medium
+aime_00976,MusicGen Medium,bcc6e5120a181c31,data/train-00039-of-00210.parquet,976,"""rock, electronic, rap""",4,0.0005607906524389694,MusicGen_medium,False,MusicGen_medium
+aime_00986,MusicGen Medium,8e7b929b3d828aac,data/train-00039-of-00210.parquet,986,"""triphop, house, electronica""",14,2.220446049250313e-16,MusicGen_medium,False,MusicGen_medium
+aime_00991,MusicGen Medium,9fb65a3627126361,data/train-00039-of-00210.parquet,991,"""pop, classical, orchestral""",19,0.030474778069279007,MusicGen_medium,True,Unknown
+aime_00992,MusicGen Medium,72ac79dccbe3782e,data/train-00039-of-00210.parquet,992,"""synthesizer, drums, organ""",20,5.362377208939506e-13,MusicGen_medium,False,MusicGen_medium
+aime_00996,MusicGen Medium,39908b38ce09fcee,data/train-00039-of-00210.parquet,996,"""ambient, idm, electronica""",24,0.022413128442546393,MusicGen_medium,True,Unknown
+aime_00998,MusicGen Medium,a1bf81c3f1d92f64,data/train-00039-of-00210.parquet,998,"""blues, christmas, piano""",26,1.4000955724791098e-06,MusicGen_medium,False,MusicGen_medium
+aime_05024,Suno v3,95ccee5f8429bc51,data/train-00040-of-00210.parquet,5024,"""ambient, orchestral, drums""",13,8.229254464531266e-07,MusicGen_medium,False,MusicGen_medium
+aime_05025,Suno v3,a6c9995abbc2c2fe,data/train-00040-of-00210.parquet,5025,"""ambient, piano, strings""",14,0.0002947634464833815,musicldm,False,musicldm
+aime_05026,Suno v3,90d732a6f1c1f158,data/train-00040-of-00210.parquet,5026,"""ambient, postrock, synthesizer""",15,0.00028485901095598454,MusicGen_medium,False,MusicGen_medium
+aime_05031,Suno v3,049a7ea79019355f,data/train-00040-of-00210.parquet,5031,"""ambient, soundtrack, keyboard""",20,0.00021113021612861882,mustango,False,mustango
+aime_05032,Suno v3,e478ff56d9b07735,data/train-00040-of-00210.parquet,5032,"""ambient, synthesizer, harp""",21,0.38815137308795444,musicldm,True,Unknown
+aime_05034,Suno v3,a97021bf2121203b,data/train-00040-of-00210.parquet,5034,"""ambient, triphop, orchestral""",23,6.19671348154327e-05,MusicGen_medium,False,MusicGen_medium
+aime_05040,Suno v3,f7578401f985d67f,data/train-00040-of-00210.parquet,5040,"""blues, singersongwriter, guitar""",29,6.796188232183198e-07,MusicGen_medium,False,MusicGen_medium
+aime_05043,Suno v3,be8b41c7d64dd07c,data/train-00041-of-00210.parquet,5043,"""breakbeat, house, deep""",1,4.338849669194289e-05,MusicGen_medium,False,MusicGen_medium
+aime_05047,Suno v3,c37088280bdd7ec4,data/train-00061-of-00210.parquet,5047,"""celtic, flute, harp""",0,0.26800210725502893,MusicGen_medium,True,Unknown
+aime_05056,Suno v3,d8f5ae223f32ec3c,data/train-00061-of-00210.parquet,5056,"""chillout, soundtrack, violin""",9,0.0032687356555008984,musicldm,False,musicldm
+aime_05057,Suno v3,3649ab655d689c8c,data/train-00061-of-00210.parquet,5057,"""chillout, techno, house""",10,0.034225145114284206,mustango,True,Unknown
+aime_05058,Suno v3,69ba890a9465bb46,data/train-00061-of-00210.parquet,5058,"""chillout, triphop, hiphop""",11,0.0009838007697388074,MusicGen_medium,False,MusicGen_medium
+aime_05064,Suno v3,2dc6fe6920111d8e,data/train-00061-of-00210.parquet,5064,"""classical, ambient, jazz""",17,0.004952142899271927,stable_audio_open,False,stable_audio_open
+aime_05067,Suno v3,54b1a9fe17ab80b0,data/train-00061-of-00210.parquet,5067,"""classical, chillout, blues""",20,4.713453373494936e-06,MusicGen_medium,False,MusicGen_medium
+aime_05069,Suno v3,9ddca8581aca0dab,data/train-00061-of-00210.parquet,5069,"""classical, choir, christmas""",22,3.827751293705717e-07,mustango,False,mustango
+aime_05070,Suno v3,cc774edcdc29762c,data/train-00081-of-00210.parquet,5070,"""classical, clarinet, trumpet""",18,0.017945485553927387,stable_audio_open,False,stable_audio_open
+aime_05071,Suno v3,7aa64a342518099d,data/train-00081-of-00210.parquet,5071,"""classical, easylistening, piano""",19,0.00023344890508669724,MusicGen_medium,False,MusicGen_medium
+aime_05073,Suno v3,b880eef6cb4b1941,data/train-00081-of-00210.parquet,5073,"""classical, electronic, choir""",21,0.03881652554874293,musicldm,True,Unknown
+aime_05074,Suno v3,da2e3a9f80c1c6b7,data/train-00081-of-00210.parquet,5074,"""classical, electronic, fast""",22,0.000292515420117212,musicldm,False,musicldm
+aime_05076,Suno v3,d3f331861487011f,data/train-00081-of-00210.parquet,5076,"""classical, electronic, synthesizer""",24,5.294425646473755e-05,MusicGen_medium,False,MusicGen_medium
+aime_05077,Suno v3,a0ea734128127536,data/train-00081-of-00210.parquet,5077,"""classical, fast, guitar""",25,7.751949102163813e-05,musicldm,False,musicldm
+aime_05078,Suno v3,063d5a247bd7d2bb,data/train-00081-of-00210.parquet,5078,"""classical, folk, country""",26,0.015438918546428981,MusicGen_medium,False,MusicGen_medium
+aime_05079,Suno v3,ffcce2d7f2d4329b,data/train-00081-of-00210.parquet,5079,"""classical, folk, guitar""",27,0.40176058014499916,musicldm,True,Unknown
+aime_05080,Suno v3,83e96f3d3249e909,data/train-00081-of-00210.parquet,5080,"""classical, hiphop, orchestra""",28,2.4202195803013637e-11,MusicGen_medium,False,MusicGen_medium
+aime_05083,Suno v3,221a8175f18a82a9,data/train-00082-of-00210.parquet,5083,"""classical, medieval, voice""",0,0.0013523800788161067,MusicGen_medium,False,MusicGen_medium
+aime_05085,Suno v3,dd7084e90c85c6ea,data/train-00082-of-00210.parquet,5085,"""classical, orchestral, oboe""",2,0.32897470457141265,MusicGen_medium,True,Unknown
+aime_05087,Suno v3,09ac76ccad1c6973,data/train-00082-of-00210.parquet,5087,"""classical, piano, horn""",4,0.445610986701772,mustango,True,Unknown
+aime_05091,Suno v3,d036858139ab6133,data/train-00082-of-00210.parquet,5091,"""classical, soundtrack, guitar""",8,0.3238759257451177,musicldm,True,Unknown
+aime_05094,Suno v3,1a6a08542a6b1edf,data/train-00102-of-00210.parquet,5094,"""classical, soundtrack, piano""",6,0.537353602783667,MusicGen_medium,True,Unknown
+aime_05095,Suno v3,97dbc5578704c266,data/train-00102-of-00210.parquet,5095,"""classical, soundtrack, sad""",7,0.0003794571840209926,MusicGen_medium,False,MusicGen_medium
+aime_05102,Suno v3,51b848797daa8ed0,data/train-00102-of-00210.parquet,5102,"""dance, holiday, christmas""",14,0.004865742497876746,mustango,False,mustango
+aime_05105,Suno v3,9cf32936d4fd6a9f,data/train-00102-of-00210.parquet,5105,"""disco, dance, synthesizer""",17,0.21326069628467703,MusicGen_medium,True,Unknown
+aime_05114,Suno v3,b206d0c9ad11b981,data/train-00102-of-00210.parquet,5114,"""easylistening, ambient, jazz""",26,3.423917034783841e-06,MusicGen_medium,False,MusicGen_medium
+aime_05118,Suno v3,dcdf0f2d4dc026d3,data/train-00119-of-00210.parquet,5118,"""easylistening, chillout, downtempo""",18,2.440270208126094e-12,MusicGen_medium,False,MusicGen_medium
+aime_05125,Suno v3,b984e065cb1b61b9,data/train-00119-of-00210.parquet,5125,"""easylistening, jazz, piano""",25,0.006272336424043123,MusicGen_medium,False,MusicGen_medium
+aime_05127,Suno v3,03f5856c40148784,data/train-00119-of-00210.parquet,5127,"""easylistening, lounge, chillout""",27,4.0653896615783225e-07,MusicGen_medium,False,MusicGen_medium
+aime_05132,Suno v3,6279984b8c16e2d3,data/train-00120-of-00210.parquet,5132,"""easylistening, soundtrack, electricguitar""",1,2.0064648165174503e-08,MusicGen_medium,False,MusicGen_medium
+aime_05133,Suno v3,ad933a1c6e912c98,data/train-00120-of-00210.parquet,5133,"""easylistening, soundtrack, strings""",2,1.510003092564105e-07,MusicGen_medium,False,MusicGen_medium
+aime_05138,Suno v3,9c1194e76aafeeb9,data/train-00120-of-00210.parquet,5138,"""electronic, ambient, experimental""",7,0.000913333410868078,MusicGen_medium,False,MusicGen_medium
+aime_03001,Mustango,144bf2d417dd3f89,data/train-00120-of-00210.parquet,3001,"""ambient, blues, piano""",8,3.892512534520165e-09,mustango,False,mustango
+aime_03003,Mustango,afaaa4aca908d916,data/train-00120-of-00210.parquet,3003,"""ambient, calm, happy""",10,0.06479394521224391,mustango,True,Unknown
+aime_03010,Mustango,98f2cbe019bdc693,data/train-00120-of-00210.parquet,3010,"""ambient, chillout, soundtrack""",17,0.0010776714485408734,mustango,False,mustango
+aime_03012,Mustango,1b9e834efe8ed5bb,data/train-00120-of-00210.parquet,3012,"""ambient, dance, synthpop""",19,5.361083132982003e-09,mustango,False,mustango
+aime_03023,Mustango,8805c3966ccd0753,data/train-00120-of-00210.parquet,3023,"""ambient, newage, soundtrack""",30,1.0501721825484367e-08,mustango,False,mustango
+aime_03031,Mustango,049a7ea79019355f,data/train-00121-of-00210.parquet,3031,"""ambient, soundtrack, keyboard""",7,0.050606303370812955,mustango,True,Unknown
+aime_03034,Mustango,a97021bf2121203b,data/train-00121-of-00210.parquet,3034,"""ambient, triphop, orchestral""",10,2.8877122915105247e-11,mustango,False,mustango
+aime_03064,Mustango,2dc6fe6920111d8e,data/train-00122-of-00210.parquet,3064,"""classical, ambient, jazz""",9,0.00041487254226257875,mustango,False,mustango
+aime_03069,Mustango,9ddca8581aca0dab,data/train-00122-of-00210.parquet,3069,"""classical, choir, christmas""",14,8.99525242070709e-08,mustango,False,mustango
+aime_03071,Mustango,7aa64a342518099d,data/train-00122-of-00210.parquet,3071,"""classical, easylistening, piano""",16,0.00017682763306192673,mustango,False,mustango
+aime_03074,Mustango,da2e3a9f80c1c6b7,data/train-00122-of-00210.parquet,3074,"""classical, electronic, fast""",19,0.03391314162799952,mustango,True,Unknown
+aime_03077,Mustango,a0ea734128127536,data/train-00122-of-00210.parquet,3077,"""classical, fast, guitar""",22,1.8957573117206472e-05,mustango,False,mustango
+aime_03078,Mustango,063d5a247bd7d2bb,data/train-00122-of-00210.parquet,3078,"""classical, folk, country""",23,2.9079052548675044e-05,mustango,False,mustango
+aime_03085,Mustango,dd7084e90c85c6ea,data/train-00122-of-00210.parquet,3085,"""classical, orchestral, oboe""",30,1.454564671932168e-06,mustango,False,mustango
+aime_03094,Mustango,1a6a08542a6b1edf,data/train-00123-of-00210.parquet,3094,"""classical, soundtrack, piano""",8,2.7557656490095894e-08,mustango,False,mustango
+aime_03102,Mustango,51b848797daa8ed0,data/train-00123-of-00210.parquet,3102,"""dance, holiday, christmas""",16,3.174289719964918e-10,mustango,False,mustango
+aime_03105,Mustango,9cf32936d4fd6a9f,data/train-00123-of-00210.parquet,3105,"""disco, dance, synthesizer""",19,1.554924435875904e-07,mustango,False,mustango
+aime_03125,Mustango,b984e065cb1b61b9,data/train-00124-of-00210.parquet,3125,"""easylistening, jazz, piano""",8,1.3895507271932672e-05,mustango,False,mustango
+aime_03156,Mustango,f33c1680f9175717,data/train-00125-of-00210.parquet,3156,"""electronic, chillout, keyboard""",8,4.382953111559118e-09,mustango,False,mustango
+aime_03174,Mustango,eff5f7ce98270732,data/train-00125-of-00210.parquet,3174,"""electronic, dubstep, voice""",26,6.217248937900877e-15,mustango,False,mustango
+aime_03186,Mustango,768c18db2c2cde60,data/train-00126-of-00210.parquet,3186,"""electronic, experimental, piano""",7,0.025213670580281122,mustango,True,Unknown
+aime_03195,Mustango,a7be90c66f0979de,data/train-00126-of-00210.parquet,3195,"""electronic, house, dubstep""",16,3.681378792730339e-05,mustango,False,mustango
+aime_03210,Mustango,b2b50bf9d1587834,data/train-00127-of-00210.parquet,3210,"""electronic, slow, bass""",0,4.5499155215678044e-06,mustango,False,mustango
+aime_03212,Mustango,38ff68aec4678119,data/train-00127-of-00210.parquet,3212,"""electronic, soundtrack, celtic""",2,0.0012370924998701405,mustango,False,mustango
+aime_03281,Mustango,94bcb0472a4b2ffc,data/train-00129-of-00210.parquet,3281,"""hiphop, rap, synthesizer""",9,4.3843831420975476e-07,mustango,False,mustango
+aime_03317,Mustango,fa3e579234be1d93,data/train-00130-of-00210.parquet,3317,"""metal, industrial, dubstep""",14,8.957945496490538e-12,mustango,False,mustango
+aime_03334,Mustango,b3d1f79b5c1fb606,data/train-00131-of-00210.parquet,3334,"""orchestral, blues, violin""",0,5.2829278729404905e-09,mustango,False,mustango
+aime_03335,Mustango,9dffef90dbad0fe1,data/train-00131-of-00210.parquet,3335,"""orchestral, dubstep, orchestra""",1,1.1796735389646429e-06,mustango,False,mustango
+aime_03337,Mustango,a6481416576cf469,data/train-00131-of-00210.parquet,3337,"""orchestral, piano, flute""",3,4.322553048274891e-06,mustango,False,mustango
+aime_03357,Mustango,61b21a5a6ac3fada,data/train-00131-of-00210.parquet,3357,"""pop, electronic, chillout""",23,1.6723404883123294e-09,mustango,False,mustango
+aime_03362,Mustango,b6faee9423e71b44,data/train-00131-of-00210.parquet,3362,"""pop, electronic, experimental""",28,0.31330651986837255,mustango,True,Unknown
+aime_03372,Mustango,d6b38fa0f390e5b7,data/train-00132-of-00210.parquet,3372,"""pop, folk, country""",7,3.142677229561741e-10,mustango,False,mustango
+aime_03375,Mustango,48d01e857611ecfb,data/train-00132-of-00210.parquet,3375,"""pop, holiday, christmas""",10,3.7355933901750404e-09,mustango,False,mustango
+aime_03378,Mustango,b02ff42306b77e8e,data/train-00132-of-00210.parquet,3378,"""pop, jazz, piano""",13,9.33161474225841e-06,mustango,False,mustango
+aime_03385,Mustango,c55324d78e46a6e6,data/train-00132-of-00210.parquet,3385,"""pop, orchestral, singersongwriter""",20,2.634226774045345e-06,mustango,False,mustango
+aime_03389,Mustango,6a03ba33fb62dc12,data/train-00132-of-00210.parquet,3389,"""pop, soundtrack, orchestral""",24,3.714894918127598e-06,mustango,False,mustango
+aime_03395,Mustango,488c1a950254c43e,data/train-00132-of-00210.parquet,3395,"""pop, triphop, synthesizer""",30,3.4384600089421014e-07,mustango,False,mustango
+aime_03407,Mustango,b792ecbbb058928d,data/train-00133-of-00210.parquet,3407,"""rock, classical, bass""",11,2.9565954129395777e-09,mustango,False,mustango
+aime_03409,Mustango,6436f7952c772ba1,data/train-00133-of-00210.parquet,3409,"""rock, classical, soundtrack""",13,0.0005778627254411361,mustango,False,mustango
+aime_03410,Mustango,b3aca0685aa0cad1,data/train-00133-of-00210.parquet,3410,"""rock, downtempo, triphop""",14,1.0109690862236675e-12,mustango,False,mustango
+aime_03416,Mustango,bcc6e5120a181c31,data/train-00133-of-00210.parquet,3416,"""rock, electronic, rap""",20,3.52139844639332e-06,mustango,False,mustango
+aime_03441,Mustango,9498669ef3d9ed24,data/train-00134-of-00210.parquet,3441,"""rock, soundtrack, dubstep""",14,8.918841221117191e-10,mustango,False,mustango
+aime_03451,Mustango,6dd4d5d7e678733b,data/train-00134-of-00210.parquet,3451,"""soundtrack, celtic, harp""",24,8.909248786903579e-05,mustango,False,mustango
+aime_03462,Mustango,e750c425b8b0634c,data/train-00135-of-00210.parquet,3462,"""soundtrack, synthpop, synthesizer""",4,7.449559499139724e-05,mustango,False,mustango
+aime_03476,Mustango,35429c542cc239e5,data/train-00135-of-00210.parquet,3476,"""techno, keyboard, bass""",18,1.4240980891200294e-06,mustango,False,mustango
+aime_03486,Mustango,8e7b929b3d828aac,data/train-00135-of-00210.parquet,3486,"""triphop, house, electronica""",28,1.120056333236974e-06,mustango,False,mustango
+aime_03491,Mustango,1414fed8ec48d7e8,data/train-00136-of-00210.parquet,3491,"""world, folk, blues""",2,1.1305623104362894e-11,mustango,False,mustango
+aime_03492,Mustango,ccabebba32b5899c,data/train-00136-of-00210.parquet,3492,"""world, folk, country""",3,6.815683573080378e-10,mustango,False,mustango
+aime_03496,Mustango,27d00a5ffed37fae,data/train-00136-of-00210.parquet,3496,"""world, orchestral, percussion""",7,2.6758819604566497e-09,mustango,False,mustango
+aime_03498,Mustango,728b41371e8ea2fc,data/train-00136-of-00210.parquet,3498,"""world, synthesizer, percussion""",9,0.1706216928396299,mustango,True,Unknown
+aime_05141,Suno v3,5d53ee93c70f849b,data/train-00136-of-00210.parquet,5141,"""electronic, ambient, hiphop""",29,6.127525678290002e-05,MusicGen_medium,False,MusicGen_medium
+aime_05149,Suno v3,dd7bd94e6154c408,data/train-00137-of-00210.parquet,5149,"""electronic, ambient, triphop""",6,1.170619157164765e-12,MusicGen_medium,False,MusicGen_medium
+aime_05154,Suno v3,d95516ddd523a234,data/train-00137-of-00210.parquet,5154,"""electronic, chillout, hiphop""",11,1.2387739989350166e-07,MusicGen_medium,False,MusicGen_medium
+aime_05155,Suno v3,af1c89cbe8539333,data/train-00137-of-00210.parquet,5155,"""electronic, chillout, idm""",12,5.259819246816733e-10,MusicGen_medium,False,MusicGen_medium
+aime_05156,Suno v3,f33c1680f9175717,data/train-00137-of-00210.parquet,5156,"""electronic, chillout, keyboard""",13,2.537795684265376e-06,MusicGen_medium,False,MusicGen_medium
+aime_05173,Suno v3,488b20a892d09792,data/train-00154-of-00210.parquet,5173,"""electronic, dubstep, synthesizer""",18,0.49802209227863714,musicldm,True,Unknown
+aime_05174,Suno v3,eff5f7ce98270732,data/train-00154-of-00210.parquet,5174,"""electronic, dubstep, voice""",19,0.10198801414021952,MusicGen_medium,True,Unknown
+aime_05177,Suno v3,38467a72ed49b8a6,data/train-00154-of-00210.parquet,5177,"""electronic, easylistening, christmas""",22,3.2472633825220143e-06,MusicGen_medium,False,MusicGen_medium
+aime_05181,Suno v3,eab21f4fb34e20b3,data/train-00154-of-00210.parquet,5181,"""electronic, easylistening, lounge""",26,1.7692514120426495e-11,MusicGen_medium,False,MusicGen_medium
+aime_05183,Suno v3,0c41a86fdf08f0cf,data/train-00154-of-00210.parquet,5183,"""electronic, experimental, drums""",28,2.9582841374331537e-06,mustango,False,mustango
+aime_05186,Suno v3,768c18db2c2cde60,data/train-00171-of-00210.parquet,5186,"""electronic, experimental, piano""",19,0.15694961509048433,stable_audio_open,True,Unknown
+aime_05193,Suno v3,1cf31dc6f9e9652a,data/train-00171-of-00210.parquet,5193,"""electronic, hiphop, reggae""",26,0.07686705590312304,MusicGen_medium,True,Unknown
+aime_05194,Suno v3,a4f33c7143a352d3,data/train-00171-of-00210.parquet,5194,"""electronic, house, deep""",27,0.07927932483645994,MusicGen_medium,True,Unknown
+aime_05195,Suno v3,a7be90c66f0979de,data/train-00171-of-00210.parquet,5195,"""electronic, house, dubstep""",28,0.026448134659292744,MusicGen_medium,True,Unknown
+aime_05204,Suno v3,3a0cb3597cea0fe4,data/train-00172-of-00210.parquet,5204,"""electronic, lounge, jazz""",6,4.5186315087430984e-05,MusicGen_medium,False,MusicGen_medium
+aime_05205,Suno v3,2f6bf15825ea1468,data/train-00172-of-00210.parquet,5205,"""electronic, lounge, percussion""",7,6.140286967681874e-05,MusicGen_medium,False,MusicGen_medium
+aime_05209,Suno v3,2c1bd4fb3bcaf5dc,data/train-00172-of-00210.parquet,5209,"""electronic, oriental, synthesizer""",26,1.3587944203585778e-05,MusicGen_medium,False,MusicGen_medium
+aime_05210,Suno v3,b2b50bf9d1587834,data/train-00172-of-00210.parquet,5210,"""electronic, slow, bass""",27,7.271724585811157e-07,MusicGen_medium,False,MusicGen_medium
+aime_05212,Suno v3,38ff68aec4678119,data/train-00172-of-00210.parquet,5212,"""electronic, soundtrack, celtic""",29,0.008738011135235091,musicldm,False,musicldm
+aime_05221,Suno v3,36c1ca0415064951,data/train-00173-of-00210.parquet,5221,"""electronic, techno, fast""",7,0.007857430644810148,musicldm,False,musicldm
+aime_05223,Suno v3,a3a948b96dc35553,data/train-00173-of-00210.parquet,5223,"""electronic, techno, house""",9,3.177522556652157e-05,MusicGen_medium,False,MusicGen_medium
+aime_05228,Suno v3,877a403ec0bd0d5f,data/train-00173-of-00210.parquet,5228,"""electronic, techno, synthpop""",14,0.029815696328483354,MusicGen_medium,True,Unknown
+aime_05230,Suno v3,77d514d40fe859ec,data/train-00173-of-00210.parquet,5230,"""electronic, trance, keyboard""",16,0.005449832055776205,MusicGen_medium,False,MusicGen_medium
+aime_05232,Suno v3,cca80fe13542d795,data/train-00174-of-00210.parquet,5232,"""electronic, triphop, experimental""",2,1.1739498262386405e-12,MusicGen_medium,False,MusicGen_medium
+aime_05238,Suno v3,68070e0e732a1aab,data/train-00174-of-00210.parquet,5238,"""electronic, triphop, voice""",8,4.02272663624359e-07,MusicGen_medium,False,MusicGen_medium
+aime_05239,Suno v3,f45f70925df2165f,data/train-00174-of-00210.parquet,5239,"""electronic, world, oriental""",9,0.013001621970825106,stable_audio_open,False,stable_audio_open
+aime_05248,Suno v3,9e8246476be3e962,data/train-00174-of-00210.parquet,5248,"""experimental, reggae, rap""",18,1.9095836023552692e-14,MusicGen_medium,False,MusicGen_medium
+aime_05250,Suno v3,6dfbae393435e7a0,data/train-00174-of-00210.parquet,5250,"""experimental, sad, piano""",20,0.0006084061827433818,musicldm,False,musicldm
+aime_05254,Suno v3,1b301934ef914db7,data/train-00175-of-00210.parquet,5254,"""folk, celtic, harp""",8,2.487379524573896e-08,musicldm,False,musicldm
+aime_05262,Suno v3,68c17225da989f7d,data/train-00175-of-00210.parquet,5262,"""folk, singersongwriter, classicalguitar""",16,0.18489715355439806,stable_audio_open,True,Unknown
+aime_05263,Suno v3,20dc18a9b7b3efe9,data/train-00175-of-00210.parquet,5263,"""funk, bass, electricguitar""",17,0.1487211236607774,MusicGen_medium,True,Unknown
+aime_05266,Suno v3,1f48df9a6b863f68,data/train-00175-of-00210.parquet,5266,"""funk, soundtrack, dance""",20,0.0048026831159888594,MusicGen_medium,False,MusicGen_medium
+aime_05267,Suno v3,72bb86dc97b73745,data/train-00175-of-00210.parquet,5267,"""funk, triphop, idm""",21,0.00011840416627484363,MusicGen_medium,False,MusicGen_medium
+aime_05269,Suno v3,a934be43bebad1ec,data/train-00175-of-00210.parquet,5269,"""funk, world, african""",23,0.14622361609208645,MusicGen_medium,True,Unknown
+aime_05272,Suno v3,af48f6e5a370c536,data/train-00175-of-00210.parquet,5272,"""hiphop, african, rap""",26,9.551160196852315e-06,MusicGen_medium,False,MusicGen_medium
+aime_05278,Suno v3,cdb6fbc31064ccba,data/train-00176-of-00210.parquet,5278,"""hiphop, rap, piano""",16,6.863025703296444e-10,MusicGen_medium,False,MusicGen_medium
+aime_05279,Suno v3,00395b668d3bd5d2,data/train-00176-of-00210.parquet,5279,"""hiphop, rap, singersongwriter""",17,3.0829006014698734e-10,MusicGen_medium,False,MusicGen_medium
+aime_05281,Suno v3,94bcb0472a4b2ffc,data/train-00176-of-00210.parquet,5281,"""hiphop, rap, synthesizer""",19,3.2358487001005187e-09,MusicGen_medium,False,MusicGen_medium
+aime_05282,Suno v3,dcba9ff85ed769ca,data/train-00176-of-00210.parquet,5282,"""hiphop, synthesizer, piano""",20,9.00714136609082e-09,MusicGen_medium,False,MusicGen_medium
+aime_05291,Suno v3,93c5339c55083aa8,data/train-00176-of-00210.parquet,5291,"""jazz, drums, acousticguitar""",29,4.315996751658169e-06,MusicGen_medium,False,MusicGen_medium
+aime_05302,Suno v3,90349c28c46be957,data/train-00177-of-00210.parquet,5302,"""latin, african, percussion""",24,0.0002507742740684993,MusicGen_medium,False,MusicGen_medium
+aime_05305,Suno v3,0d0cb0890c696299,data/train-00177-of-00210.parquet,5305,"""lounge, chillout, jazz""",27,7.245692934532144e-11,MusicGen_medium,False,MusicGen_medium
+aime_05313,Suno v3,eaca12bcbb53ea9d,data/train-00178-of-00210.parquet,5313,"""metal, ambient, oriental""",4,0.0008644690728677462,musicldm,False,musicldm
+aime_05317,Suno v3,fa3e579234be1d93,data/train-00178-of-00210.parquet,5317,"""metal, industrial, dubstep""",8,0.06601992885240338,MusicGen_medium,True,Unknown
+aime_05318,Suno v3,c29d0def165fe5ff,data/train-00178-of-00210.parquet,5318,"""metal, progressive, synthesizer""",9,0.01047096503220124,mustango,False,mustango
+aime_05321,Suno v3,6175d63ad9c86a3b,data/train-00178-of-00210.parquet,5321,"""metal, rock, heavymetal""",27,0.10814532138461608,mustango,True,Unknown
+aime_05322,Suno v3,d3341aa30f09612d,data/train-00178-of-00210.parquet,5322,"""metal, rock, soundtrack""",28,0.00022883241881843652,MusicGen_medium,False,MusicGen_medium
+aime_05323,Suno v3,6fdb87dc1d92cf03,data/train-00178-of-00210.parquet,5323,"""metal, soundtrack, orchestral""",29,4.005578114840702e-05,musicldm,False,musicldm
+aime_05324,Suno v3,0739f6e5e6e53a9f,data/train-00178-of-00210.parquet,5324,"""metal, soundtrack, progressive""",30,8.468377391546156e-07,musicldm,False,musicldm
+aime_05325,Suno v3,089c945abd0e8371,data/train-00179-of-00210.parquet,5325,"""metal, space, guitar""",0,0.0092665014415515,MusicGen_medium,False,MusicGen_medium
+aime_05330,Suno v3,fa3e6501bc3da03c,data/train-00179-of-00210.parquet,5330,"""newage, world, african""",5,2.0514280036909582e-06,MusicGen_medium,False,MusicGen_medium
+aime_05332,Suno v3,649a5ce876d28b84,data/train-00179-of-00210.parquet,5332,"""newage, world, orchestral""",7,0.19730513430307517,MusicGen_medium,True,Unknown
+aime_05333,Suno v3,a08830e3506058d6,data/train-00179-of-00210.parquet,5333,"""newage, world, oriental""",8,0.014721741081976991,stable_audio_open,False,stable_audio_open
+aime_05334,Suno v3,b3d1f79b5c1fb606,data/train-00179-of-00210.parquet,5334,"""orchestral, blues, violin""",9,0.285179631411563,musicldm,True,Unknown
+aime_05335,Suno v3,9dffef90dbad0fe1,data/train-00179-of-00210.parquet,5335,"""orchestral, dubstep, orchestra""",10,0.0064068619026640405,MusicGen_medium,False,MusicGen_medium
+aime_05336,Suno v3,5bf0f1d7362af8da,data/train-00179-of-00210.parquet,5336,"""orchestral, folk, celtic""",11,0.00011919234967006087,MusicGen_medium,False,MusicGen_medium
+aime_05337,Suno v3,a6481416576cf469,data/train-00179-of-00210.parquet,5337,"""orchestral, piano, flute""",12,0.012542110010844154,musicldm,False,musicldm
+aime_05342,Suno v3,619ee4fcdc448687,data/train-00180-of-00210.parquet,5342,"""pop, classical, newage""",1,0.013856561559218439,stable_audio_open,False,stable_audio_open
+aime_05348,Suno v3,bdd8ad2642475d59,data/train-00180-of-00210.parquet,5348,"""pop, disco, funk""",7,0.008478295211715281,mustango,False,mustango
+aime_05353,Suno v3,7ec7e3b6704b6d99,data/train-00180-of-00210.parquet,5353,"""pop, easylistening, trumpet""",12,1.916372621935114e-05,MusicGen_medium,False,MusicGen_medium
+aime_05357,Suno v3,61b21a5a6ac3fada,data/train-00180-of-00210.parquet,5357,"""pop, electronic, chillout""",16,3.480993271409716e-12,MusicGen_medium,False,MusicGen_medium
+aime_05362,Suno v3,b6faee9423e71b44,data/train-00180-of-00210.parquet,5362,"""pop, electronic, experimental""",21,4.146949597394478e-05,MusicGen_medium,False,MusicGen_medium
+aime_05363,Suno v3,d0b7020aadc76318,data/train-00181-of-00210.parquet,5363,"""pop, electronic, guitar""",6,1.685376184989984e-05,MusicGen_medium,False,MusicGen_medium
+aime_05372,Suno v3,d6b38fa0f390e5b7,data/train-00181-of-00210.parquet,5372,"""pop, folk, country""",15,0.008755835078485985,mustango,False,mustango
+aime_05375,Suno v3,48d01e857611ecfb,data/train-00181-of-00210.parquet,5375,"""pop, holiday, christmas""",18,0.4311640426529485,stable_audio_open,True,Unknown
+aime_05378,Suno v3,b02ff42306b77e8e,data/train-00181-of-00210.parquet,5378,"""pop, jazz, piano""",21,0.10482537661026281,MusicGen_medium,True,Unknown
+aime_05382,Suno v3,e7b57683f4e96aa7,data/train-00181-of-00210.parquet,5382,"""pop, mellow, guitar""",25,2.1640235470243852e-07,MusicGen_medium,False,MusicGen_medium
+aime_05385,Suno v3,c55324d78e46a6e6,data/train-00182-of-00210.parquet,5385,"""pop, orchestral, singersongwriter""",12,5.82460037512611e-06,MusicGen_medium,False,MusicGen_medium
+aime_05389,Suno v3,6a03ba33fb62dc12,data/train-00182-of-00210.parquet,5389,"""pop, soundtrack, orchestral""",16,0.00925329925719831,MusicGen_medium,False,MusicGen_medium
+aime_05392,Suno v3,1595069f9a8bac7e,data/train-00182-of-00210.parquet,5392,"""pop, synthesizer, piano""",19,9.285158993121989e-06,MusicGen_medium,False,MusicGen_medium
+aime_05395,Suno v3,488c1a950254c43e,data/train-00182-of-00210.parquet,5395,"""pop, triphop, synthesizer""",22,0.0005335927375152982,MusicGen_medium,False,MusicGen_medium
+aime_05407,Suno v3,b792ecbbb058928d,data/train-00183-of-00210.parquet,5407,"""rock, classical, bass""",18,0.062130509950978685,mustango,True,Unknown
+aime_05409,Suno v3,6436f7952c772ba1,data/train-00183-of-00210.parquet,5409,"""rock, classical, soundtrack""",20,0.10350286452041424,MusicGen_medium,True,Unknown
+aime_05410,Suno v3,b3aca0685aa0cad1,data/train-00183-of-00210.parquet,5410,"""rock, downtempo, triphop""",21,4.401067732473507e-09,MusicGen_medium,False,MusicGen_medium
+aime_05411,Suno v3,c57bdb91f04273e8,data/train-00183-of-00210.parquet,5411,"""rock, easylistening, electricguitar""",22,0.010938373098735465,MusicGen_medium,False,MusicGen_medium
+aime_05415,Suno v3,e5f2f4a71bcc893f,data/train-00183-of-00210.parquet,5415,"""rock, electronic, newwave""",26,0.04531048608342125,stable_audio_open,True,Unknown
+aime_05416,Suno v3,bcc6e5120a181c31,data/train-00183-of-00210.parquet,5416,"""rock, electronic, rap""",27,0.4864280066291524,musicldm,True,Unknown
+aime_05418,Suno v3,a49bbd77793b35a7,data/train-00183-of-00210.parquet,5418,"""rock, electronic, space""",29,0.03805424715005423,MusicGen_medium,True,Unknown
+aime_05424,Suno v3,673f44aee6064f2c,data/train-00184-of-00210.parquet,5424,"""rock, hiphop, bass""",4,0.015161935748544297,MusicGen_medium,False,MusicGen_medium
+aime_05427,Suno v3,f22ea1d8d93f577f,data/train-00184-of-00210.parquet,5427,"""rock, orchestral, happy""",7,0.2035539415576083,musicldm,True,Unknown
+aime_05432,Suno v3,224fb8b72c38194c,data/train-00184-of-00210.parquet,5432,"""rock, pop, funk""",27,0.0004317452228712604,musicldm,False,musicldm
+aime_05434,Suno v3,cb83210d6fcfa259,data/train-00184-of-00210.parquet,5434,"""rock, pop, progressive""",29,8.657655871013858e-05,MusicGen_medium,False,MusicGen_medium
+aime_05439,Suno v3,6546380234da5db9,data/train-00185-of-00210.parquet,5439,"""rock, progressive, guitar""",3,0.02586177567214909,MusicGen_medium,True,Unknown
+aime_05441,Suno v3,9498669ef3d9ed24,data/train-00185-of-00210.parquet,5441,"""rock, soundtrack, dubstep""",5,1.623316335908065e-06,MusicGen_medium,False,MusicGen_medium
+aime_05451,Suno v3,6dd4d5d7e678733b,data/train-00185-of-00210.parquet,5451,"""soundtrack, celtic, harp""",30,0.2493624983340288,MusicGen_medium,True,Unknown
+aime_05452,Suno v3,82fe48bbb447d7ae,data/train-00186-of-00210.parquet,5452,"""soundtrack, folk, country""",0,0.22764362851940423,musicldm,True,Unknown
+aime_05456,Suno v3,cf4f63cf40dbdd6a,data/train-00186-of-00210.parquet,5456,"""soundtrack, horn, violin""",4,0.0017140995218943855,MusicGen_medium,False,MusicGen_medium
+aime_05462,Suno v3,e750c425b8b0634c,data/train-00186-of-00210.parquet,5462,"""soundtrack, synthpop, synthesizer""",10,0.38018762969660425,musicldm,True,Unknown
+aime_05465,Suno v3,27c6cfa41b3b7609,data/train-00186-of-00210.parquet,5465,"""soundtrack, world, tribal""",13,0.004906955829588555,stable_audio_open,False,stable_audio_open
+aime_05466,Suno v3,d51eff2f98a02908,data/train-00186-of-00210.parquet,5466,"""synthesizer, bass, electricguitar""",14,6.360801918880998e-05,MusicGen_medium,False,MusicGen_medium
+aime_05471,Suno v3,bb805285a2de3e32,data/train-00186-of-00210.parquet,5471,"""techno, experimental, trance""",19,0.48981178805199577,MusicGen_medium,True,Unknown
+aime_05473,Suno v3,0f3dceebfe8cfe3b,data/train-00187-of-00210.parquet,5473,"""techno, house, tribal""",5,0.00020088238219639898,MusicGen_medium,False,MusicGen_medium
+aime_05476,Suno v3,35429c542cc239e5,data/train-00187-of-00210.parquet,5476,"""techno, keyboard, bass""",8,0.27449714422956795,MusicGen_medium,True,Unknown
+aime_05478,Suno v3,1d65a1b2c674b99a,data/train-00187-of-00210.parquet,5478,"""techno, voice, bass""",10,1.759223877684235e-10,MusicGen_medium,False,MusicGen_medium
+aime_05480,Suno v3,07ee95daffd1bd58,data/train-00187-of-00210.parquet,5480,"""trance, house, celtic""",12,0.01128630673471187,mustango,False,mustango
+aime_05484,Suno v3,cd474b1352f57501,data/train-00187-of-00210.parquet,5484,"""triphop, experimental, progressive""",16,0.2768303249704207,mustango,True,Unknown
+aime_05486,Suno v3,8e7b929b3d828aac,data/train-00187-of-00210.parquet,5486,"""triphop, house, electronica""",18,1.2954897476991079e-07,MusicGen_medium,False,MusicGen_medium
+aime_05491,Suno v3,1414fed8ec48d7e8,data/train-00187-of-00210.parquet,5491,"""world, folk, blues""",23,0.24461067357358157,musicldm,True,Unknown
+aime_05492,Suno v3,ccabebba32b5899c,data/train-00187-of-00210.parquet,5492,"""world, folk, country""",24,0.0021748913224984845,MusicGen_medium,False,MusicGen_medium
+aime_05495,Suno v3,8c2f8199033dda1b,data/train-00188-of-00210.parquet,5495,"""world, latin, guitar""",11,0.0004952681101298984,MusicGen_medium,False,MusicGen_medium
+aime_05496,Suno v3,27d00a5ffed37fae,data/train-00188-of-00210.parquet,5496,"""world, orchestral, percussion""",12,0.0010479923492201504,MusicGen_medium,False,MusicGen_medium
+aime_05498,Suno v3,728b41371e8ea2fc,data/train-00188-of-00210.parquet,5498,"""world, synthesizer, percussion""",14,8.300352205559136e-08,MusicGen_medium,False,MusicGen_medium
+aime_05501,Suno v3.5,144bf2d417dd3f89,data/train-00188-of-00210.parquet,5501,"""ambient, blues, piano""",17,0.4055854243929199,mustango,True,Unknown
+aime_05503,Suno v3.5,afaaa4aca908d916,data/train-00188-of-00210.parquet,5503,"""ambient, calm, happy""",19,0.0015800536704225765,MusicGen_medium,False,MusicGen_medium
+aime_05510,Suno v3.5,98f2cbe019bdc693,data/train-00188-of-00210.parquet,5510,"""ambient, chillout, soundtrack""",26,0.00272107785495157,MusicGen_medium,False,MusicGen_medium
+aime_05512,Suno v3.5,1b9e834efe8ed5bb,data/train-00188-of-00210.parquet,5512,"""ambient, dance, synthpop""",28,0.006084875697098369,MusicGen_medium,False,MusicGen_medium
+aime_05516,Suno v3.5,93e4f1fbb4d007da,data/train-00189-of-00210.parquet,5516,"""ambient, experimental, trumpet""",1,0.004422675086599104,stable_audio_open,False,stable_audio_open
+aime_05518,Suno v3.5,6b121a98dca81a3c,data/train-00189-of-00210.parquet,5518,"""ambient, holiday, christmas""",18,0.0271936927649139,stable_audio_open,True,Unknown
+aime_05519,Suno v3.5,39908b38ce09fcee,data/train-00189-of-00210.parquet,5519,"""ambient, idm, electronica""",19,0.5917703165606965,stable_audio_open,True,Unknown
+aime_05520,Suno v3.5,b99003639693aa3b,data/train-00189-of-00210.parquet,5520,"""ambient, jazz, progressive""",20,5.704188377197994e-08,MusicGen_medium,False,MusicGen_medium
+aime_05523,Suno v3.5,8805c3966ccd0753,data/train-00189-of-00210.parquet,5523,"""ambient, newage, soundtrack""",23,0.03138986066814231,MusicGen_medium,True,Unknown
+aime_05524,Suno v3.5,95ccee5f8429bc51,data/train-00189-of-00210.parquet,5524,"""ambient, orchestral, drums""",24,6.213273695654387e-06,MusicGen_medium,False,MusicGen_medium
+aime_05525,Suno v3.5,a6c9995abbc2c2fe,data/train-00189-of-00210.parquet,5525,"""ambient, piano, strings""",25,0.005003330215123114,MusicGen_medium,False,MusicGen_medium
+aime_05526,Suno v3.5,90d732a6f1c1f158,data/train-00189-of-00210.parquet,5526,"""ambient, postrock, synthesizer""",26,0.4877547019950651,mustango,True,Unknown
+aime_05531,Suno v3.5,049a7ea79019355f,data/train-00190-of-00210.parquet,5531,"""ambient, soundtrack, keyboard""",0,0.00045568553847086246,MusicGen_medium,False,MusicGen_medium
+aime_05532,Suno v3.5,e478ff56d9b07735,data/train-00190-of-00210.parquet,5532,"""ambient, synthesizer, harp""",1,0.05285805176846592,musicldm,True,Unknown
+aime_05534,Suno v3.5,a97021bf2121203b,data/train-00190-of-00210.parquet,5534,"""ambient, triphop, orchestral""",3,7.675896290348927e-05,MusicGen_medium,False,MusicGen_medium
+aime_05540,Suno v3.5,f7578401f985d67f,data/train-00190-of-00210.parquet,5540,"""blues, singersongwriter, guitar""",23,1.1518913687891263e-05,MusicGen_medium,False,MusicGen_medium
+aime_05543,Suno v3.5,be8b41c7d64dd07c,data/train-00190-of-00210.parquet,5543,"""breakbeat, house, deep""",26,0.0003510551996571687,MusicGen_medium,False,MusicGen_medium
+aime_05547,Suno v3.5,c37088280bdd7ec4,data/train-00190-of-00210.parquet,5547,"""celtic, flute, harp""",30,0.10006449981108456,musicldm,True,Unknown
+aime_05556,Suno v3.5,d8f5ae223f32ec3c,data/train-00191-of-00210.parquet,5556,"""chillout, soundtrack, violin""",8,0.03681832450601885,MusicGen_medium,True,Unknown
+aime_05557,Suno v3.5,3649ab655d689c8c,data/train-00191-of-00210.parquet,5557,"""chillout, techno, house""",9,0.0001263593460381074,MusicGen_medium,False,MusicGen_medium
+aime_05558,Suno v3.5,69ba890a9465bb46,data/train-00191-of-00210.parquet,5558,"""chillout, triphop, hiphop""",10,2.1740476821019428e-06,MusicGen_medium,False,MusicGen_medium
+aime_05564,Suno v3.5,2dc6fe6920111d8e,data/train-00191-of-00210.parquet,5564,"""classical, ambient, jazz""",30,0.02015271352657888,MusicGen_medium,False,MusicGen_medium
+aime_05567,Suno v3.5,54b1a9fe17ab80b0,data/train-00192-of-00210.parquet,5567,"""classical, chillout, blues""",2,2.2520119102864555e-10,MusicGen_medium,False,MusicGen_medium
+aime_05569,Suno v3.5,9ddca8581aca0dab,data/train-00192-of-00210.parquet,5569,"""classical, choir, christmas""",4,0.1708533089121429,musicldm,True,Unknown
+aime_05570,Suno v3.5,cc774edcdc29762c,data/train-00192-of-00210.parquet,5570,"""classical, clarinet, trumpet""",5,0.000918019011125315,musicldm,False,musicldm
+aime_05571,Suno v3.5,7aa64a342518099d,data/train-00192-of-00210.parquet,5571,"""classical, easylistening, piano""",6,0.034297057651707985,MusicGen_medium,True,Unknown
+aime_05573,Suno v3.5,b880eef6cb4b1941,data/train-00192-of-00210.parquet,5573,"""classical, electronic, choir""",8,0.0015779770978829877,MusicGen_medium,False,MusicGen_medium
+aime_05574,Suno v3.5,da2e3a9f80c1c6b7,data/train-00192-of-00210.parquet,5574,"""classical, electronic, fast""",9,0.2256859636985229,stable_audio_open,True,Unknown
+aime_05576,Suno v3.5,d3f331861487011f,data/train-00192-of-00210.parquet,5576,"""classical, electronic, synthesizer""",11,0.006183857287739514,MusicGen_medium,False,MusicGen_medium
+aime_05577,Suno v3.5,a0ea734128127536,data/train-00192-of-00210.parquet,5577,"""classical, fast, guitar""",12,0.004880271741303233,mustango,False,mustango
+aime_05578,Suno v3.5,063d5a247bd7d2bb,data/train-00192-of-00210.parquet,5578,"""classical, folk, country""",13,0.0002241858908517136,MusicGen_medium,False,MusicGen_medium
+aime_05579,Suno v3.5,ffcce2d7f2d4329b,data/train-00192-of-00210.parquet,5579,"""classical, folk, guitar""",14,0.2075898657187245,stable_audio_open,True,Unknown
+aime_05580,Suno v3.5,83e96f3d3249e909,data/train-00192-of-00210.parquet,5580,"""classical, hiphop, orchestra""",15,1.8206602668824345e-06,MusicGen_medium,False,MusicGen_medium
+aime_05583,Suno v3.5,221a8175f18a82a9,data/train-00193-of-00210.parquet,5583,"""classical, medieval, voice""",1,4.80197277163974e-07,musicldm,False,musicldm
+aime_05585,Suno v3.5,dd7084e90c85c6ea,data/train-00193-of-00210.parquet,5585,"""classical, orchestral, oboe""",3,0.047091073342511613,musicldm,True,Unknown
+aime_05587,Suno v3.5,09ac76ccad1c6973,data/train-00193-of-00210.parquet,5587,"""classical, piano, horn""",5,0.00867683391848828,musicldm,False,musicldm
+aime_05591,Suno v3.5,d036858139ab6133,data/train-00193-of-00210.parquet,5591,"""classical, soundtrack, guitar""",9,0.10853133408926574,stable_audio_open,True,Unknown
+aime_05594,Suno v3.5,1a6a08542a6b1edf,data/train-00193-of-00210.parquet,5594,"""classical, soundtrack, piano""",12,0.0015705143539346267,mustango,False,mustango
+aime_05595,Suno v3.5,97dbc5578704c266,data/train-00193-of-00210.parquet,5595,"""classical, soundtrack, sad""",13,1.6815812753367965e-07,MusicGen_medium,False,MusicGen_medium
+aime_05602,Suno v3.5,51b848797daa8ed0,data/train-00193-of-00210.parquet,5602,"""dance, holiday, christmas""",20,0.4834415078227221,MusicGen_medium,True,Unknown
+aime_05605,Suno v3.5,9cf32936d4fd6a9f,data/train-00194-of-00210.parquet,5605,"""disco, dance, synthesizer""",6,3.54607980896926e-05,stable_audio_open,False,stable_audio_open
+aime_05614,Suno v3.5,b206d0c9ad11b981,data/train-00194-of-00210.parquet,5614,"""easylistening, ambient, jazz""",15,0.00022147014564655176,stable_audio_open,False,stable_audio_open
+aime_05618,Suno v3.5,dcdf0f2d4dc026d3,data/train-00194-of-00210.parquet,5618,"""easylistening, chillout, downtempo""",19,0.22894210725258235,MusicGen_medium,True,Unknown
+aime_05625,Suno v3.5,b984e065cb1b61b9,data/train-00194-of-00210.parquet,5625,"""easylistening, jazz, piano""",26,0.026932729801226407,MusicGen_medium,True,Unknown
+aime_05627,Suno v3.5,03f5856c40148784,data/train-00195-of-00210.parquet,5627,"""easylistening, lounge, chillout""",11,7.993605777301127e-15,MusicGen_medium,False,MusicGen_medium
+aime_05632,Suno v3.5,6279984b8c16e2d3,data/train-00195-of-00210.parquet,5632,"""easylistening, soundtrack, electricguitar""",16,0.00011485340089267826,MusicGen_medium,False,MusicGen_medium
+aime_05633,Suno v3.5,ad933a1c6e912c98,data/train-00195-of-00210.parquet,5633,"""easylistening, soundtrack, strings""",17,2.9217825936456165e-09,MusicGen_medium,False,MusicGen_medium
+aime_05638,Suno v3.5,9c1194e76aafeeb9,data/train-00195-of-00210.parquet,5638,"""electronic, ambient, experimental""",22,0.0027160993383386067,MusicGen_medium,False,MusicGen_medium
+aime_05641,Suno v3.5,5d53ee93c70f849b,data/train-00195-of-00210.parquet,5641,"""electronic, ambient, hiphop""",25,0.06155170860747572,MusicGen_medium,True,Unknown
+aime_05649,Suno v3.5,dd7bd94e6154c408,data/train-00196-of-00210.parquet,5649,"""electronic, ambient, triphop""",16,1.2315570785403906e-10,MusicGen_medium,False,MusicGen_medium
+aime_05654,Suno v3.5,d95516ddd523a234,data/train-00196-of-00210.parquet,5654,"""electronic, chillout, hiphop""",21,0.0010980746916250395,MusicGen_medium,False,MusicGen_medium
+aime_05655,Suno v3.5,af1c89cbe8539333,data/train-00196-of-00210.parquet,5655,"""electronic, chillout, idm""",22,0.38043343169308275,MusicGen_medium,True,Unknown
+aime_05656,Suno v3.5,f33c1680f9175717,data/train-00196-of-00210.parquet,5656,"""electronic, chillout, keyboard""",23,2.561161633329867e-06,MusicGen_medium,False,MusicGen_medium
+aime_05673,Suno v3.5,488b20a892d09792,data/train-00197-of-00210.parquet,5673,"""electronic, dubstep, synthesizer""",23,0.0001172000559446218,MusicGen_medium,False,MusicGen_medium
+aime_05674,Suno v3.5,eff5f7ce98270732,data/train-00197-of-00210.parquet,5674,"""electronic, dubstep, voice""",24,5.279806269964382e-08,MusicGen_medium,False,MusicGen_medium
+aime_05677,Suno v3.5,38467a72ed49b8a6,data/train-00197-of-00210.parquet,5677,"""electronic, easylistening, christmas""",27,4.958902504514917e-06,MusicGen_medium,False,MusicGen_medium
+aime_05681,Suno v3.5,eab21f4fb34e20b3,data/train-00198-of-00210.parquet,5681,"""electronic, easylistening, lounge""",0,2.8270228491500404e-08,MusicGen_medium,False,MusicGen_medium
+aime_05683,Suno v3.5,0c41a86fdf08f0cf,data/train-00198-of-00210.parquet,5683,"""electronic, experimental, drums""",2,8.70330449564971e-06,stable_audio_open,False,stable_audio_open
+aime_05686,Suno v3.5,768c18db2c2cde60,data/train-00198-of-00210.parquet,5686,"""electronic, experimental, piano""",5,0.03997815012643591,MusicGen_medium,True,Unknown
+aime_05693,Suno v3.5,1cf31dc6f9e9652a,data/train-00198-of-00210.parquet,5693,"""electronic, hiphop, reggae""",26,0.004438376835556812,MusicGen_medium,False,MusicGen_medium
+aime_05694,Suno v3.5,a4f33c7143a352d3,data/train-00198-of-00210.parquet,5694,"""electronic, house, deep""",27,0.3550842837697098,audioldm2,True,Unknown
+aime_05695,Suno v3.5,a7be90c66f0979de,data/train-00198-of-00210.parquet,5695,"""electronic, house, dubstep""",28,0.0007307515011509835,MusicGen_medium,False,MusicGen_medium
+aime_05704,Suno v3.5,3a0cb3597cea0fe4,data/train-00199-of-00210.parquet,5704,"""electronic, lounge, jazz""",6,0.39157384665317096,stable_audio_open,True,Unknown
+aime_05705,Suno v3.5,2f6bf15825ea1468,data/train-00199-of-00210.parquet,5705,"""electronic, lounge, percussion""",7,2.3486984790377363e-07,MusicGen_medium,False,MusicGen_medium
+aime_05709,Suno v3.5,2c1bd4fb3bcaf5dc,data/train-00199-of-00210.parquet,5709,"""electronic, oriental, synthesizer""",11,0.33742177735649714,musicldm,True,Unknown
+aime_05710,Suno v3.5,b2b50bf9d1587834,data/train-00199-of-00210.parquet,5710,"""electronic, slow, bass""",12,0.0002211815612775947,MusicGen_medium,False,MusicGen_medium
+aime_05712,Suno v3.5,38ff68aec4678119,data/train-00199-of-00210.parquet,5712,"""electronic, soundtrack, celtic""",14,1.3824275058027524e-10,MusicGen_medium,False,MusicGen_medium
+aime_05721,Suno v3.5,36c1ca0415064951,data/train-00200-of-00210.parquet,5721,"""electronic, techno, fast""",6,0.005710616812459546,MusicGen_medium,False,MusicGen_medium
+aime_05723,Suno v3.5,a3a948b96dc35553,data/train-00200-of-00210.parquet,5723,"""electronic, techno, house""",8,0.0052765898580717785,MusicGen_medium,False,MusicGen_medium
+aime_05728,Suno v3.5,877a403ec0bd0d5f,data/train-00200-of-00210.parquet,5728,"""electronic, techno, synthpop""",13,0.007974166716629316,MusicGen_medium,False,MusicGen_medium
+aime_05730,Suno v3.5,77d514d40fe859ec,data/train-00200-of-00210.parquet,5730,"""electronic, trance, keyboard""",15,0.007227468095965972,MusicGen_medium,False,MusicGen_medium
+aime_05732,Suno v3.5,cca80fe13542d795,data/train-00200-of-00210.parquet,5732,"""electronic, triphop, experimental""",17,1.2653873848744723e-06,MusicGen_medium,False,MusicGen_medium
+aime_05738,Suno v3.5,68070e0e732a1aab,data/train-00201-of-00210.parquet,5738,"""electronic, triphop, voice""",7,0.0015580394367031847,MusicGen_medium,False,MusicGen_medium
+aime_05739,Suno v3.5,f45f70925df2165f,data/train-00201-of-00210.parquet,5739,"""electronic, world, oriental""",8,0.031299593506064594,MusicGen_medium,True,Unknown
+aime_05748,Suno v3.5,9e8246476be3e962,data/train-00201-of-00210.parquet,5748,"""experimental, reggae, rap""",17,0.1861965172506147,MusicGen_medium,True,Unknown
+aime_05750,Suno v3.5,6dfbae393435e7a0,data/train-00201-of-00210.parquet,5750,"""experimental, sad, piano""",19,0.02207276268288838,mustango,True,Unknown
+aime_05754,Suno v3.5,1b301934ef914db7,data/train-00201-of-00210.parquet,5754,"""folk, celtic, harp""",23,0.062044352497350186,MusicGen_medium,True,Unknown
+aime_05762,Suno v3.5,68c17225da989f7d,data/train-00202-of-00210.parquet,5762,"""folk, singersongwriter, classicalguitar""",1,0.3132796452524522,stable_audio_open,True,Unknown
+aime_05763,Suno v3.5,20dc18a9b7b3efe9,data/train-00202-of-00210.parquet,5763,"""funk, bass, electricguitar""",2,0.01609391939208371,MusicGen_medium,False,MusicGen_medium
+aime_05766,Suno v3.5,1f48df9a6b863f68,data/train-00202-of-00210.parquet,5766,"""funk, soundtrack, dance""",5,0.14584123432878604,musicldm,True,Unknown
+aime_05767,Suno v3.5,72bb86dc97b73745,data/train-00202-of-00210.parquet,5767,"""funk, triphop, idm""",6,8.404734332945196e-06,MusicGen_medium,False,MusicGen_medium
+aime_05769,Suno v3.5,a934be43bebad1ec,data/train-00202-of-00210.parquet,5769,"""funk, world, african""",8,0.541246921031797,stable_audio_open,True,Unknown
+aime_05772,Suno v3.5,af48f6e5a370c536,data/train-00202-of-00210.parquet,5772,"""hiphop, african, rap""",11,6.956064613206081e-09,MusicGen_medium,False,MusicGen_medium
+aime_05778,Suno v3.5,cdb6fbc31064ccba,data/train-00202-of-00210.parquet,5778,"""hiphop, rap, piano""",17,0.008004554581370282,stable_audio_open,False,stable_audio_open
+aime_05779,Suno v3.5,00395b668d3bd5d2,data/train-00202-of-00210.parquet,5779,"""hiphop, rap, singersongwriter""",18,0.00024084841627747267,MusicGen_medium,False,MusicGen_medium
+aime_05781,Suno v3.5,94bcb0472a4b2ffc,data/train-00202-of-00210.parquet,5781,"""hiphop, rap, synthesizer""",20,0.25910313005537255,MusicGen_medium,True,Unknown
+aime_05782,Suno v3.5,dcba9ff85ed769ca,data/train-00202-of-00210.parquet,5782,"""hiphop, synthesizer, piano""",21,0.026107472453875347,musicldm,True,Unknown
+aime_05791,Suno v3.5,93c5339c55083aa8,data/train-00203-of-00210.parquet,5791,"""jazz, drums, acousticguitar""",0,0.04814411663930529,MusicGen_medium,True,Unknown
+aime_05802,Suno v3.5,90349c28c46be957,data/train-00203-of-00210.parquet,5802,"""latin, african, percussion""",11,0.01613700797029949,MusicGen_medium,False,MusicGen_medium
+aime_05805,Suno v3.5,0d0cb0890c696299,data/train-00203-of-00210.parquet,5805,"""lounge, chillout, jazz""",14,0.12423656259698002,musicldm,True,Unknown
+aime_05813,Suno v3.5,eaca12bcbb53ea9d,data/train-00203-of-00210.parquet,5813,"""metal, ambient, oriental""",22,0.37381488992838763,MusicGen_medium,True,Unknown
+aime_05817,Suno v3.5,fa3e579234be1d93,data/train-00203-of-00210.parquet,5817,"""metal, industrial, dubstep""",26,8.342845192466086e-09,MusicGen_medium,False,MusicGen_medium
+aime_05818,Suno v3.5,c29d0def165fe5ff,data/train-00203-of-00210.parquet,5818,"""metal, progressive, synthesizer""",27,0.08630567817451718,MusicGen_medium,True,Unknown
+aime_05821,Suno v3.5,6175d63ad9c86a3b,data/train-00204-of-00210.parquet,5821,"""metal, rock, heavymetal""",0,0.022105663148589416,MusicGen_medium,True,Unknown
+aime_05822,Suno v3.5,d3341aa30f09612d,data/train-00204-of-00210.parquet,5822,"""metal, rock, soundtrack""",1,0.16089116359995326,musicldm,True,Unknown
+aime_05823,Suno v3.5,6fdb87dc1d92cf03,data/train-00204-of-00210.parquet,5823,"""metal, soundtrack, orchestral""",2,0.1933623255958975,stable_audio_open,True,Unknown
+aime_05824,Suno v3.5,0739f6e5e6e53a9f,data/train-00204-of-00210.parquet,5824,"""metal, soundtrack, progressive""",3,0.002138864094838988,MusicGen_medium,False,MusicGen_medium
+aime_05825,Suno v3.5,089c945abd0e8371,data/train-00204-of-00210.parquet,5825,"""metal, space, guitar""",4,1.3353401487559147e-05,musicldm,False,musicldm
+aime_05830,Suno v3.5,fa3e6501bc3da03c,data/train-00204-of-00210.parquet,5830,"""newage, world, african""",9,3.7189265084225376e-05,MusicGen_medium,False,MusicGen_medium
+aime_05832,Suno v3.5,649a5ce876d28b84,data/train-00204-of-00210.parquet,5832,"""newage, world, orchestral""",11,0.0016800865837943713,MusicGen_medium,False,MusicGen_medium
+aime_05833,Suno v3.5,a08830e3506058d6,data/train-00204-of-00210.parquet,5833,"""newage, world, oriental""",12,7.989984851519694e-07,MusicGen_medium,False,MusicGen_medium
+aime_05834,Suno v3.5,b3d1f79b5c1fb606,data/train-00204-of-00210.parquet,5834,"""orchestral, blues, violin""",13,0.4743541058247447,musicldm,True,Unknown
+aime_05835,Suno v3.5,9dffef90dbad0fe1,data/train-00204-of-00210.parquet,5835,"""orchestral, dubstep, orchestra""",14,0.0016190895671787109,MusicGen_medium,False,MusicGen_medium
+aime_05836,Suno v3.5,5bf0f1d7362af8da,data/train-00204-of-00210.parquet,5836,"""orchestral, folk, celtic""",15,0.17102695243649257,MusicGen_medium,True,Unknown
+aime_05837,Suno v3.5,a6481416576cf469,data/train-00204-of-00210.parquet,5837,"""orchestral, piano, flute""",16,0.014236254286041583,MusicGen_medium,False,MusicGen_medium
+aime_05842,Suno v3.5,619ee4fcdc448687,data/train-00204-of-00210.parquet,5842,"""pop, classical, newage""",21,0.00013418791758668114,MusicGen_medium,False,MusicGen_medium
+aime_05848,Suno v3.5,bdd8ad2642475d59,data/train-00204-of-00210.parquet,5848,"""pop, disco, funk""",27,0.0049544570497640494,MusicGen_medium,False,MusicGen_medium
+aime_05853,Suno v3.5,7ec7e3b6704b6d99,data/train-00205-of-00210.parquet,5853,"""pop, easylistening, trumpet""",2,1.0993695865879616e-05,MusicGen_medium,False,MusicGen_medium
+aime_05857,Suno v3.5,61b21a5a6ac3fada,data/train-00205-of-00210.parquet,5857,"""pop, electronic, chillout""",6,1.2510696360434892e-05,MusicGen_medium,False,MusicGen_medium
+aime_05862,Suno v3.5,b6faee9423e71b44,data/train-00205-of-00210.parquet,5862,"""pop, electronic, experimental""",11,0.02053817987650275,MusicGen_medium,False,MusicGen_medium
+aime_05863,Suno v3.5,d0b7020aadc76318,data/train-00205-of-00210.parquet,5863,"""pop, electronic, guitar""",12,0.05849021696777423,MusicGen_medium,True,Unknown
+aime_05872,Suno v3.5,d6b38fa0f390e5b7,data/train-00205-of-00210.parquet,5872,"""pop, folk, country""",21,0.0002974533279909153,MusicGen_medium,False,MusicGen_medium
+aime_05875,Suno v3.5,48d01e857611ecfb,data/train-00205-of-00210.parquet,5875,"""pop, holiday, christmas""",24,0.0628317998124488,musicldm,True,Unknown
+aime_05878,Suno v3.5,b02ff42306b77e8e,data/train-00205-of-00210.parquet,5878,"""pop, jazz, piano""",27,0.09399386284028921,musicldm,True,Unknown
+aime_05882,Suno v3.5,e7b57683f4e96aa7,data/train-00206-of-00210.parquet,5882,"""pop, mellow, guitar""",1,0.1601811662829754,MusicGen_medium,True,Unknown
+aime_05885,Suno v3.5,c55324d78e46a6e6,data/train-00206-of-00210.parquet,5885,"""pop, orchestral, singersongwriter""",4,2.9469939630821784e-06,MusicGen_medium,False,MusicGen_medium
+aime_05889,Suno v3.5,6a03ba33fb62dc12,data/train-00206-of-00210.parquet,5889,"""pop, soundtrack, orchestral""",8,0.00581633948506266,MusicGen_medium,False,MusicGen_medium
+aime_05892,Suno v3.5,1595069f9a8bac7e,data/train-00206-of-00210.parquet,5892,"""pop, synthesizer, piano""",11,0.0009071123140547144,MusicGen_medium,False,MusicGen_medium
+aime_05895,Suno v3.5,488c1a950254c43e,data/train-00206-of-00210.parquet,5895,"""pop, triphop, synthesizer""",14,8.41245217519937e-06,MusicGen_medium,False,MusicGen_medium
+aime_05907,Suno v3.5,b792ecbbb058928d,data/train-00206-of-00210.parquet,5907,"""rock, classical, bass""",26,2.9413311781301132e-05,MusicGen_medium,False,MusicGen_medium
+aime_05909,Suno v3.5,6436f7952c772ba1,data/train-00206-of-00210.parquet,5909,"""rock, classical, soundtrack""",28,0.03118271861764288,MusicGen_medium,True,Unknown
+aime_05910,Suno v3.5,b3aca0685aa0cad1,data/train-00206-of-00210.parquet,5910,"""rock, downtempo, triphop""",29,9.672351786171873e-08,MusicGen_medium,False,MusicGen_medium
+aime_05911,Suno v3.5,c57bdb91f04273e8,data/train-00207-of-00210.parquet,5911,"""rock, easylistening, electricguitar""",0,1.1812986800974201e-06,MusicGen_medium,False,MusicGen_medium
+aime_05915,Suno v3.5,e5f2f4a71bcc893f,data/train-00207-of-00210.parquet,5915,"""rock, electronic, newwave""",4,3.4966097783861727e-07,MusicGen_medium,False,MusicGen_medium
+aime_05916,Suno v3.5,bcc6e5120a181c31,data/train-00207-of-00210.parquet,5916,"""rock, electronic, rap""",5,0.1195438114910985,MusicGen_medium,True,Unknown
+aime_05918,Suno v3.5,a49bbd77793b35a7,data/train-00207-of-00210.parquet,5918,"""rock, electronic, space""",7,0.182861685048067,MusicGen_medium,True,Unknown
+aime_05924,Suno v3.5,673f44aee6064f2c,data/train-00207-of-00210.parquet,5924,"""rock, hiphop, bass""",13,0.03107326754187867,MusicGen_medium,True,Unknown
+aime_05927,Suno v3.5,f22ea1d8d93f577f,data/train-00207-of-00210.parquet,5927,"""rock, orchestral, happy""",16,0.002951241151231354,MusicGen_medium,False,MusicGen_medium
+aime_05932,Suno v3.5,224fb8b72c38194c,data/train-00207-of-00210.parquet,5932,"""rock, pop, funk""",21,0.4724058448017088,MusicGen_medium,True,Unknown
+aime_05934,Suno v3.5,cb83210d6fcfa259,data/train-00207-of-00210.parquet,5934,"""rock, pop, progressive""",23,0.0006806523193821912,MusicGen_medium,False,MusicGen_medium
+aime_05939,Suno v3.5,6546380234da5db9,data/train-00207-of-00210.parquet,5939,"""rock, progressive, guitar""",28,0.05148076066565277,musicldm,True,Unknown
+aime_05941,Suno v3.5,9498669ef3d9ed24,data/train-00208-of-00210.parquet,5941,"""rock, soundtrack, dubstep""",0,0.03821665896017046,mustango,True,Unknown
+aime_05951,Suno v3.5,6dd4d5d7e678733b,data/train-00208-of-00210.parquet,5951,"""soundtrack, celtic, harp""",10,0.0855406129010543,MusicGen_medium,True,Unknown
+aime_05952,Suno v3.5,82fe48bbb447d7ae,data/train-00208-of-00210.parquet,5952,"""soundtrack, folk, country""",11,0.00044850813814534263,MusicGen_medium,False,MusicGen_medium
+aime_05956,Suno v3.5,cf4f63cf40dbdd6a,data/train-00208-of-00210.parquet,5956,"""soundtrack, horn, violin""",15,0.21745277484044478,musicldm,True,Unknown
+aime_05962,Suno v3.5,e750c425b8b0634c,data/train-00208-of-00210.parquet,5962,"""soundtrack, synthpop, synthesizer""",21,0.015196109426644844,MusicGen_medium,False,MusicGen_medium
+aime_05965,Suno v3.5,27c6cfa41b3b7609,data/train-00208-of-00210.parquet,5965,"""soundtrack, world, tribal""",24,0.005304521393006745,MusicGen_medium,False,MusicGen_medium
+aime_05966,Suno v3.5,d51eff2f98a02908,data/train-00208-of-00210.parquet,5966,"""synthesizer, bass, electricguitar""",25,0.06762087156769148,MusicGen_medium,True,Unknown
+aime_05971,Suno v3.5,bb805285a2de3e32,data/train-00209-of-00210.parquet,5971,"""techno, experimental, trance""",0,0.13923666066012397,MusicGen_medium,True,Unknown
+aime_05973,Suno v3.5,0f3dceebfe8cfe3b,data/train-00209-of-00210.parquet,5973,"""techno, house, tribal""",2,0.15625535773755517,MusicGen_medium,True,Unknown
+aime_05976,Suno v3.5,35429c542cc239e5,data/train-00209-of-00210.parquet,5976,"""techno, keyboard, bass""",5,9.258717681426276e-09,MusicGen_medium,False,MusicGen_medium
+aime_05978,Suno v3.5,1d65a1b2c674b99a,data/train-00209-of-00210.parquet,5978,"""techno, voice, bass""",7,7.00548663523648e-09,MusicGen_medium,False,MusicGen_medium
+aime_05980,Suno v3.5,07ee95daffd1bd58,data/train-00209-of-00210.parquet,5980,"""trance, house, celtic""",9,7.743139462945692e-12,MusicGen_medium,False,MusicGen_medium
+aime_05984,Suno v3.5,cd474b1352f57501,data/train-00209-of-00210.parquet,5984,"""triphop, experimental, progressive""",13,3.0247535143246296e-08,MusicGen_medium,False,MusicGen_medium
+aime_05986,Suno v3.5,8e7b929b3d828aac,data/train-00209-of-00210.parquet,5986,"""triphop, house, electronica""",15,0.42484452883891277,stable_audio_open,True,Unknown
+aime_05991,Suno v3.5,1414fed8ec48d7e8,data/train-00209-of-00210.parquet,5991,"""world, folk, blues""",20,0.4559094830210185,MusicGen_medium,True,Unknown
+aime_05992,Suno v3.5,ccabebba32b5899c,data/train-00209-of-00210.parquet,5992,"""world, folk, country""",21,4.277312064593364e-05,MusicGen_medium,False,MusicGen_medium
+aime_05995,Suno v3.5,8c2f8199033dda1b,data/train-00209-of-00210.parquet,5995,"""world, latin, guitar""",24,0.11007428858840673,stable_audio_open,True,Unknown
+aime_05996,Suno v3.5,27d00a5ffed37fae,data/train-00209-of-00210.parquet,5996,"""world, orchestral, percussion""",25,0.3815257553520055,mustango,True,Unknown
+aime_05998,Suno v3.5,728b41371e8ea2fc,data/train-00209-of-00210.parquet,5998,"""world, synthesizer, percussion""",27,0.00029430445108880043,MusicGen_medium,False,MusicGen_medium

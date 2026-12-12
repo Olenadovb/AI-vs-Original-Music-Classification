@@ -1,0 +1,5 @@
+model,MusicGen_medium,audioldm2,musicldm,mustango,stable_audio_open
+MusicGen Medium,46,1,1,2,0
+Mustango,0,0,0,50,0
+Suno v3,103,0,24,13,10
+Suno v3.5,108,1,18,7,16

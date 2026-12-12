@@ -1,0 +1,2 @@
+threshold,known_test_false_rejection,suno_unknown_recall,suno_unknown_precision,suno_unknown_f1,binary_known_unknown_auroc,known_forced_macro_f1,open_set_macro_f1,known_n,unknown_n,true_detected_unknown,false_unknown_from_known,dataset,generator_provenance,unique_suno_prompts,overlap_prompts_removed,target_validation_known_acceptance,validation_actual_acceptance
+0.0212266554666076,0.04785276073619632,0.44921875,0.3709677419354839,0.40636042402826855,0.8697076303680983,0.984050097849803,0.8630565869534071,4075,256,115,195,SunoCaps,published as Suno V3,64,64,0.95,0.95
