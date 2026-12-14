@@ -1,0 +1,2 @@
+fused_model,reference_model,fused_test_macro_f1,fused_ci_low,fused_ci_high,reference_test_macro_f1,reference_ci_low,reference_ci_high,difference,difference_ci_low,difference_ci_high,share_resamples_fused_not_better,fused_test_errors,reference_test_errors,n_bootstrap,n_track_ids,seed
+All four | SVM | concat,MuQ | SVM | single,0.9930042736887119,0.9903501551571557,0.995656926649358,0.9896314460382867,0.9862751712295394,0.9930082440455296,0.0033728276504252364,0.0004817734940312679,0.006260254254777306,0.009,29,43,1000,829,42

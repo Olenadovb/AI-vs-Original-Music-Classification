@@ -1,0 +1,71 @@
+{
+  "representations": [
+    "MuQ",
+    "MERT",
+    "CLAP",
+    "Handcrafted"
+  ],
+  "feature_sets": {
+    "MuQ": [
+      "MuQ"
+    ],
+    "MERT": [
+      "MERT"
+    ],
+    "CLAP": [
+      "CLAP"
+    ],
+    "Handcrafted": [
+      "Handcrafted"
+    ],
+    "MuQ+MERT": [
+      "MuQ",
+      "MERT"
+    ],
+    "MuQ+Handcrafted": [
+      "MuQ",
+      "Handcrafted"
+    ],
+    "MERT+Handcrafted": [
+      "MERT",
+      "Handcrafted"
+    ],
+    "MuQ+MERT+Handcrafted": [
+      "MuQ",
+      "MERT",
+      "Handcrafted"
+    ],
+    "All four": [
+      "MuQ",
+      "MERT",
+      "CLAP",
+      "Handcrafted"
+    ]
+  },
+  "fusion_variants": {
+    "concat": "hstack blocks, one StandardScaler (models.py pipeline)",
+    "block_balanced": "StandardScaler per block, block b scaled by sqrt(D / (B * d_b))"
+  },
+  "classifiers": {
+    "Logistic Regression": {
+      "max_iter": 1000,
+      "C": 1.0
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  },
+  "fit_policy": "scalers and classifiers fit on train only; no refit on train + validation",
+  "selection": "per feature set, best (classifier, fusion) by validation Macro F1",
+  "test_policy": "test evaluated once, only for the 9 selected models",
+  "bootstrap": {
+    "unit": "track_id",
+    "n_resamples": 1000,
+    "seed": 42,
+    "ci": "2.5th-97.5th percentile of paired differences"
+  },
+  "reference": "MuQ + SVM (notebook 03)",
+  "split_policy": "reuse original track_id-grouped train / validation / test"
+}

@@ -1,0 +1,2 @@
+classifier,test_accuracy,test_macro_f1,test_ai_recall,test_real_recall,n_test
+SVM,0.9743589743589743,0.9743588057778158,0.9769230769230769,0.9717948717948718,1560
