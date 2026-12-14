@@ -1,0 +1,5 @@
+domain,true_generator,MusicGen_medium,audioldm2,musicldm,mustango,stable_audio_open,n
+FakeMusicCaps test,MusicGen_medium,802,6,2,2,3,815
+FakeMusicCaps test,mustango,0,6,5,802,2,815
+AIME,MusicGen_medium,46,1,1,2,0,50
+AIME,mustango,0,0,0,50,0,50

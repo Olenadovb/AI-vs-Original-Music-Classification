@@ -1,0 +1,6 @@
+representation,silhouette_euclidean,silhouette_cosine,davies_bouldin,calinski_harabasz,knn5_purity,linear_probe_val_macro_f1,selected_model_test_macro_f1
+All four (concat),3,2,3,3,2,1,1
+MuQ,2,1,1,2,1,2,2
+MERT,5,4,4,5,4,3,3
+CLAP,1,3,5,4,3,4,4
+Handcrafted,4,5,2,1,5,5,5
