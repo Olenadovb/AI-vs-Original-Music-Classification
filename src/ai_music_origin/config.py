@@ -1,4 +1,4 @@
-"""Load and validate the YAML config that drives every command in this project."""
+"""Load and validate experiment configuration."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Any
 
 import yaml
 
-REQUIRED_KEYS = ("seed", "paths", "split", "cv", "model", "logging")
+REQUIRED_KEYS = ("seed", "paths")
 
 
 class ConfigError(ValueError):
