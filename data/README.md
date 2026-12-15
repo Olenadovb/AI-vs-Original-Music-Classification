@@ -14,7 +14,7 @@ Raw audio is not stored in this repository. Prepared metadata, splits, features,
 | AIME | [Hugging Face](https://huggingface.co/datasets/disco-eth/AIME) | CC BY 4.0 for generated audio; separate licenses for real tracks and description tags |
 | HAIM | [Hugging Face](https://huggingface.co/datasets/mippia/HAIM) | CC BY-NC 4.0 for audio and third-party data, subject to source-specific terms |
 | Echoes | [Hugging Face](https://huggingface.co/datasets/Octavian97/Echoes) | CC BY-SA 4.0 |
-| Level 4 | Course/hackathon-provided evaluation data (`audio/level4/`) | Source-specific terms; redistribution permission not confirmed |
+| Level 4 | AI vs Original Music — hackathon data (`audio/level4/`) | License not specified |
 
 Check the original dataset pages and licenses before using or sharing the data and embeddings.
 
@@ -75,7 +75,7 @@ Lyria Pro 3 is used only for testing. The additional HAIM generators do not intr
 
 ### Level4 evaluation set
 
-Level4 is a separate external evaluation set containing 183 audio clips from three generators:
+Level 4 is an external evaluation subset from the AI vs Original Music hackathon dataset containing 183 audio clips from three generators:
 
 | Generator | Clips |
 |---|---:|
