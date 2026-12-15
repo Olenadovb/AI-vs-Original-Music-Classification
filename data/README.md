@@ -2,24 +2,98 @@
 
 This file describes the datasets used in the project, their sources, terms of use, preprocessing, and organization.
 
-Raw audio is not distributed through this repository.
-Precomputed acoustic features, audio embeddings, metadata,
-dataset splits, and manifests are available as a separate
-Kaggle dataset to facilitate reproducibility.
+Raw audio is not stored in this repository. Prepared metadata, splits, features, embeddings and manifests are available separately on Kaggle. See the [main README](../README.md) for the models and results.
 
 ## Sources
 
 | Dataset | Source | License / terms |
 |---|---|---|
-| FakeMusicCaps v2 (2025) | [Zenodo](https://zenodo.org/records/15063698) | Publicly available; explicit dataset license not specified in the Zenodo record |
+| FakeMusicCaps v2 (2025) | [Zenodo](https://zenodo.org/records/15063698) | Publicly available; an explicit dataset license has not been confirmed |
 | MusicCaps | [Hugging Face](https://huggingface.co/datasets/google/MusicCaps) | CC BY-SA 4.0 for the published dataset metadata; original audio subject to its own rights |
-| SunoCaps | [Kaggle](https://www.kaggle.com/datasets/miguelcivit/sunocaps) | CC BY-SA 4 |
+| SunoCaps | [Kaggle](https://www.kaggle.com/datasets/miguelcivit/sunocaps) | CC BY-SA 4.0 |
 | AIME | [Hugging Face](https://huggingface.co/datasets/disco-eth/AIME) | CC BY 4.0 for generated audio; separate licenses for real tracks and description tags |
 | HAIM | [Hugging Face](https://huggingface.co/datasets/mippia/HAIM) | CC BY-NC 4.0 for audio and third-party data, subject to source-specific terms |
 | Echoes | [Hugging Face](https://huggingface.co/datasets/Octavian97/Echoes) | CC BY-SA 4.0 |
+| Level 4 | Course/hackathon-provided evaluation data (`audio/level4/`) | Source-specific terms; redistribution permission not confirmed |
+
+Check the original dataset pages and licenses before using or sharing the data and embeddings.
 
 ## Dataset descriptions
+### FakeMusicCaps
 
+FakeMusicCaps is the primary dataset used for acoustic feature analysis, generator attribution, closed-set classification, and leave-one-generator-out experiments.
+
+- 27,605 audio clips.
+- 5,521 unique MusicCaps prompts.
+- Five balanced generator classes, with 5,521 clips per generator.
+- WAV, mono, 16 kHz, 32-bit floating-point audio.
+
+Generators:
+
+- AudioLDM2 (`audioldm2`)
+- MusicGen Medium (`MusicGen_medium`)
+- MusicLDM (`musicldm`)
+- Mustango (`mustango`)
+- Stable Audio Open (`stable_audio_open`)
+
+Each prompt has five generated versions, allowing comparisons between generators under shared musical descriptions.
+
+### MusicCaps
+
+MusicCaps contains 5,521 descriptions of human-made music associated with 10-second YouTube excerpts.
+
+We use its captions and metadata to annotate FakeMusicCaps and its original audio excerpts to construct the binary AI vs Real dataset.
+
+After downloading and filtering the original audio, 5,210 real clips were retained. Each real clip was paired with one generated FakeMusicCaps clip sharing the same `track_id`, resulting in a balanced dataset of 10,420 samples.
+
+### SunoCaps
+
+SunoCaps contains 256 AI-generated tracks based on 64 MusicCaps entries, with four generated versions per entry.
+
+It is used to evaluate generalization to Suno, a generator absent from the original FakeMusicCaps training data.
+
+### AIME
+
+The AI Music Evaluation Dataset contains 6,000 generated tracks from 12 models and services, together with 500 human-made MTG-Jamendo tracks.
+
+Selected subsets are used for external evaluation, including commercial generators such as Suno and Udio. The original evaluation subset and the expanded AIME subset are maintained separately. AIME samples are not used for model training or development.
+
+### HAIM
+
+The Human-AI Music Dataset contains music associated with different stages and degrees of AI involvement in music production.
+
+The selected sources include:
+
+- MTG-Jamendo (real music)
+- ACE-Step 1.5
+- MusicGen
+- Lyria Pro 3
+
+HAIM is used to expand the binary AI vs Real training dataset and evaluate model robustness. The final model uses 2,792 additional HAIM training samples: 846 from the initial subset and 1,946 from the expanded subset.
+
+Lyria Pro 3 is used only for testing. The additional HAIM generators do not introduce new classes to the attribution classifier.
+
+### Level4 evaluation set
+
+Level4 is a separate external evaluation set containing 183 audio clips from three generators:
+
+| Generator | Clips |
+|---|---:|
+| ACE-Step 1.5 | 61 |
+| SA3 Medium | 61 |
+| YuE 2 | 61 |
+
+It is used exclusively for external generalization testing and is not included in training, hyperparameter tuning, or model selection.
+
+### Echoes
+
+Echoes is a music deepfake detection dataset containing 4,468 AI-generated tracks from 12 generation systems.
+
+Its generated tracks are semantically aligned with reference human-made music.
+
+We use 1,200 AI-generated clips for external evaluation, with 100 clips per generator. Duplicate audio entries are removed, and distinct reference groups are selected within each generator.
+
+Eight generator families are treated as unseen. Since the selected subset contains only AI-generated music, it is used to measure AI detection and unknown generator recall, not overall binary accuracy.
 
 ## Data acquisition and reproduction
 
@@ -59,90 +133,6 @@ Original audio recordings are not included. Experiments involving raw audio anal
 ### Option 2: Reproduction from original datasets
 
 The original datasets can be obtained from the sources listed above. The following sections describe the available data acquisition and preparation procedures.
-
-
-#### FakeMusicCaps
-
-FakeMusicCaps is the primary dataset used for acoustic feature analysis, generator attribution, closed-set classification, and leave-one-generator-out experiments.
-
-- 27,605 audio clips.
-- 5,521 unique MusicCaps prompts.
-- Five balanced generator classes, with 5,521 clips per generator.
-- WAV, mono, 16 kHz, 32-bit floating-point audio.
-
-Generators:
-
-- AudioLDM2 (`audioldm2`)
-- MusicGen Medium (`MusicGen_medium`)
-- MusicLDM (`musicldm`)
-- Mustango (`mustango`)
-- Stable Audio Open (`stable_audio_open`)
-
-Each prompt has five generated versions, allowing comparisons between generators under shared musical descriptions.
-
-#### MusicCaps
-
-MusicCaps contains 5,521 descriptions of human-made music associated with 10-second YouTube excerpts.
-
-We use its captions and metadata to annotate FakeMusicCaps and its original audio excerpts to construct the binary AI vs Real dataset.
-
-After downloading and filtering the original audio, 5,210 real clips were retained. Each real clip was paired with one generated FakeMusicCaps clip sharing the same `track_id`, resulting in a balanced dataset of 10,420 samples.
-
-#### SunoCaps
-
-SunoCaps contains 256 AI-generated tracks based on 64 MusicCaps entries, with four generated versions per entry.
-
-It is used to evaluate generalization to Suno, a generator absent from the original FakeMusicCaps training data.
-
-#### AIME
-
-The AI Music Evaluation Dataset contains 6,000 generated tracks from 12 models and services, together with 500 human-made MTG-Jamendo tracks.
-
-Selected subsets are used for external evaluation, including commercial generators such as Suno and Udio. The original evaluation subset and the expanded AIME subset are maintained separately. AIME samples are not used for model training or development.
-
-#### HAIM
-
-The Human-AI Music Dataset contains music associated with different stages and degrees of AI involvement in music production.
-
-The selected sources include:
-
-- MTG-Jamendo (real music)
-- ACE-Step 1.5
-- MusicGen
-- Lyria Pro 3
-
-HAIM is used for training-data expansion and robustness experiments. Only selected subsets are downloaded.
-
-#### Level4 evaluation set
-
-Level4 is a separate external evaluation set containing 183 audio clips from three generators:
-
-| Generator | Clips |
-|---|---:|
-| ACE-Step 1.5 | 61 |
-| SA3 Medium | 61 |
-| YuE 2 | 61 |
-
-It is used exclusively for external generalization testing and is not included in training, hyperparameter tuning, or model selection.
-
-#### Echoes
-
-Echoes is a music deepfake detection dataset containing 4,468 AI-generated tracks from 12 generation systems.
-
-Its generated tracks are semantically aligned with reference human-made music.
-
-A subset of 1,200 AI-generated samples is used for final external evaluation of the selected pipeline.
-
-## License and terms of use
-
-- All datasets remain subject to their original licenses and source-specific terms.
-- MusicCaps captions and metadata are distributed under CC BY-SA 4.0. Original music recordings may be subject to separate copyright restrictions.
-- AIME generated audio is distributed under CC BY 4.0. MTG-Jamendo recordings have individual track licenses, while description tags are distributed under CC BY-NC-SA 4.0.
-- HAIM includes non-commercial usage restrictions and additional source-specific conditions.
-- The repository does not redistribute original audio recordings.
-- The project is intended for academic research and educational purposes.
-
-## Data acquisition
 
 ### FakeMusicCaps and MusicCaps metadata
 
@@ -194,6 +184,18 @@ External datasets may require additional preprocessing because of differences in
 
 Robustness experiments additionally evaluate the effects of audio transformations and technical distribution shifts.
 
+## License and terms of use
+
+The MIT license covers the project code, not third-party data. The original dataset licenses and terms still apply to audio, metadata and potentially to derived files such as embeddings and model artifacts.
+
+- The license of FakeMusicCaps v2 and permission to redistribute Level 4 have not been confirmed. Public access does not mean that the data can be freely redistributed.
+- MusicCaps metadata is under CC BY-SA 4.0; original recordings may have different rights.
+- AIME generated audio is under CC BY 4.0. MTG-Jamendo tracks have individual licenses, and description tags are under CC BY-NC-SA 4.0.
+- HAIM has non-commercial and source-specific restrictions.
+
+We do not redistribute raw audio through the repository. The project is intended for research and education. Check the source terms before sharing prepared data or models.
+
+
 ## Data splits
 
 ### FakeMusicCaps
@@ -231,6 +233,23 @@ Real and generated clips sharing the same `track_id` are assigned to the same sp
 | Validation | 788 | 788 | 1,576 |
 | Test | 793 | 793 | 1,586 |
 | **Total** | **5,210** | **5,210** | **10,420** |
+
+### Final pipeline (09b)
+
+The final pipeline uses the five original AI generator classes and the available real MusicCaps clips. This is different from the balanced AI vs Real dataset above.
+
+| Original test cohort | Clips |
+|---|---:|
+| AI-generated | 4,075 |
+| Real | 780 |
+| **Total** | **4,855** |
+
+The total differs from earlier experiments because we combine real and AI clips and remove samples with detected ID or caption overlap with selected external datasets. The exact rows are defined by the manifests and the 09b notebook.
+
+HAIM has separate training, validation and test groups. We use `haim09_group_map.csv` to match groups across the initial and expanded subsets, and check sample IDs and audio hashes for duplicates. Lyria Pro 3 is test-only.
+
+We divide validation groups into three parts: training the combined decision rule (where needed), tuning thresholds, and selecting models. Development includes five Leave-One-Generator-Out (LOGO) folds and one extra fold that leaves out ACE-Step.
+
 
 ### External evaluation and data expansion
 
@@ -289,9 +308,17 @@ through the project's Kaggle dataset.
 | `haim_extra_manifest.csv` | Expanded HAIM subset |
 | `haim09_group_map.csv` | Group assignments for the expanded HAIM experiments |
 
-External audio embeddings are stored in separate `.npz` files corresponding to their dataset and representation.
+External embedding files use the pattern `<dataset>_<representation>_embeddings.npz`, where the dataset stem is `sunocaps`, `aime`, `aime_extra`, `level4`, `haim` or `haim_extra`, and the representation is `clap`, `mert` or `muq` (for example, `haim_extra_muq_embeddings.npz`). The final 09b evaluation requires all three representations for the cohorts included in that run.
 
-Cached features and embeddings are reused across experiments to avoid unnecessary recomputation.
+| Additional artifact | Purpose |
+|---|---|
+| `level4_extraction_versions.json` | Level 4 extraction environment metadata |
+| `09_extraction_versions.json` | Expanded HAIM extraction environment metadata |
+
+External NPZ files are matched to manifests by sample ID, not row order. The loader checks embedding dimensions, valid values, unique IDs, model names and audio hashes where available. For HAIM, it checks the hashes of the cropped audio, not the original full tracks. Keep each NPZ file with its matching manifest and extraction settings.
+
+The saved 09b model and results are separate from the prepared data. Experiment 10b also needs the original Echoes results ZIP. Local caches can be reused to avoid repeating calculations.
+
 
 ## Personal data and ethical considerations
 
