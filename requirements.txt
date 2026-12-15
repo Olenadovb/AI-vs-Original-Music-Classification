@@ -11,3 +11,4 @@ streamlit==1.61.1
 huggingface_hub==1.27.0
 librosa==1.0.0
 kagglehub
+huggingface-hub
