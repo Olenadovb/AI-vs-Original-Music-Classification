@@ -1,0 +1,7 @@
+dataset,source,n,recall,ci_low,ci_high,method
+AIME,Suno v3,150,0.0,0.0,0.0,prompt/tag cluster bootstrap
+AIME,Suno v3.5,150,0.013333333333333334,0.0,0.03333333333333333,prompt/tag cluster bootstrap
+Level4,acestep15,61,0.18032786885245902,0.10379140124053522,0.29474156348120717,Wilson (independence unverified)
+Level4,sa3_medium,61,0.06557377049180328,0.025793704489567193,0.15682801679895442,Wilson (independence unverified)
+Level4,yue2,61,0.0,0.0,0.05924386789810976,Wilson (independence unverified)
+SunoCaps,SunoCaps,256,0.00390625,0.0,0.01171875,prompt/tag cluster bootstrap

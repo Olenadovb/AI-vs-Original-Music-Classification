@@ -1,0 +1,2 @@
+n,accuracy,macro_f1,balanced_accuracy,known_validation_acceptance
+1560,0.975,0.9749999075440368,0.975,0.95

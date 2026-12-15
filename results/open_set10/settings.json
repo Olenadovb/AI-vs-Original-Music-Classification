@@ -1,0 +1,6 @@
+{
+  "model_sha": "4fe63c4a6034511c70b5fb66d188cf0dfc7edc07bf13f154f4b79aee83216a11",
+  "gate_threshold": 0.24780063576362285,
+  "novelty_threshold": 0.005039071363194925,
+  "scope": "retrospective diagnostic only"
+}

@@ -1,0 +1,19 @@
+dataset,source,n,novelty_auroc
+aime,Suno v3,150,0.892237218813906
+aime,Suno v3.5,150,0.9463067484662577
+aime_extra_new_tags,Riffusion,315,0.9357507060083747
+aime_extra_new_tags,Suno v3,315,0.9075859382607849
+aime_extra_new_tags,Suno v3.5,315,0.9239925990846236
+aime_extra_new_tags,Udio,315,0.9419378712630248
+aime_extra_shared_tags,Riffusion,185,0.9215931023047589
+aime_extra_shared_tags,Suno v3,35,0.9099456617002629
+aime_extra_shared_tags,Suno v3.5,35,0.9587449605609115
+aime_extra_shared_tags,Udio,185,0.9179293649477699
+haim,ace_step_1_5,43,0.9288172349835925
+haim,lyria_pro3,300,0.929837218813906
+haim09_fresh_groups,ace_step_1_5,110,0.9071121026213051
+haim_extra,lyria_pro3,300,0.9345505112474438
+level4,acestep15,61,0.9443507995574776
+level4,sa3_medium,61,0.9528633209292969
+level4,yue2,61,0.8681082168359651
+sunocaps,SunoCaps,256,0.9231326687116566
