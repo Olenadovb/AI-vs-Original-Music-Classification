@@ -1,0 +1,27 @@
+dataset,source,MusicGen_medium,audioldm2,musicldm,mustango,stable_audio_open
+aime,Suno v3,24,0,3,1,1
+aime,Suno v3.5,17,0,1,1,0
+aime_extra_new_tags,Riffusion,0,0,32,8,0
+aime_extra_new_tags,Suno v3,52,0,3,2,0
+aime_extra_new_tags,Suno v3.5,43,0,4,3,4
+aime_extra_new_tags,Udio,0,0,2,5,0
+aime_extra_shared_tags,Riffusion,0,0,26,5,1
+aime_extra_shared_tags,Suno v3,4,0,0,0,0
+aime_extra_shared_tags,Suno v3.5,2,0,0,0,0
+aime_extra_shared_tags,Udio,2,1,5,2,0
+echoes,brev,0,0,2,0,1
+echoes,diffrhythm,0,0,0,5,0
+echoes,elevenlabs,2,1,13,0,1
+echoes,mubert,0,0,4,0,0
+echoes,producer,14,0,7,0,0
+echoes,songgen,0,0,0,100,0
+echoes,suno,4,0,3,0,0
+echoes,udio,1,0,1,0,0
+haim,ace_step_1_5,8,0,6,0,0
+haim,lyria_pro3,5,0,2,0,0
+haim09_fresh_groups,ace_step_1_5,17,0,14,0,0
+haim_extra,lyria_pro3,4,0,2,0,0
+level4,acestep15,5,0,5,0,0
+level4,sa3_medium,2,1,2,0,0
+level4,yue2,21,0,0,0,0
+sunocaps,SunoCaps,9,0,0,15,2

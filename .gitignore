@@ -249,5 +249,29 @@ results/open_set/unknown_detection/unknown_detection_test_predictions.csv
 results/open_set/follow_up/muq_lr_logo_novelty_scores.npz
 results/open_set/external_suno/known_test_predictions.csv
 results/open_set/external_suno/known_prompt_audit.csv
+
+
 .venv-muq/
 .venv/
+
+
+# Experiment caches
+results/**/cache/
+
+# Intermediate training checkpoints
+results/**/evaluation_checkpoint.joblib
+
+# Exported result archives
+results/**/*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example

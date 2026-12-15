@@ -1,0 +1,49 @@
+rule,dataset,source,n,binary_only_ai_rate,parallel_ai_rate,changed_real_to_ai,changed_ai_to_real
+best_parallel,aime,Suno v3,150,0.6666666666666666,0.58,7,20
+best_parallel,aime,Suno v3.5,150,0.58,0.52,5,14
+best_parallel,aime_extra_new_tags,Riffusion,315,0.08571428571428572,0.780952380952381,219,0
+best_parallel,aime_extra_new_tags,Suno v3,315,0.6825396825396826,0.6,14,40
+best_parallel,aime_extra_new_tags,Suno v3.5,315,0.6571428571428571,0.580952380952381,12,36
+best_parallel,aime_extra_new_tags,Udio,315,0.07936507936507936,0.10793650793650794,19,10
+best_parallel,aime_extra_shared_tags,Riffusion,185,0.08648648648648649,0.7837837837837838,129,0
+best_parallel,aime_extra_shared_tags,Suno v3,35,0.6285714285714286,0.5428571428571428,4,7
+best_parallel,aime_extra_shared_tags,Suno v3.5,35,0.5714285714285714,0.6,4,3
+best_parallel,aime_extra_shared_tags,Udio,185,0.15675675675675677,0.12972972972972974,8,13
+best_parallel,haim,ace_step_1_5,43,1.0,0.9767441860465116,0,1
+best_parallel,haim,haim_musicgen,37,0.972972972972973,1.0,1,0
+best_parallel,haim,jamendo,82,0.04878048780487805,0.036585365853658534,1,2
+best_parallel,haim,lyria_pro3,300,0.19333333333333333,0.11666666666666667,6,29
+best_parallel,level4,acestep15,61,1.0,1.0,0,0
+best_parallel,level4,sa3_medium,61,0.6557377049180327,0.39344262295081966,0,16
+best_parallel,level4,yue2,61,0.9344262295081968,0.8524590163934426,0,5
+best_parallel,original,MusicGen_medium,815,0.9938650306748467,1.0,5,0
+best_parallel,original,audioldm2,815,0.996319018404908,1.0,3,0
+best_parallel,original,musicldm,815,0.9987730061349693,1.0,1,0
+best_parallel,original,mustango,815,0.9950920245398773,1.0,4,0
+best_parallel,original,real,780,0.0858974358974359,0.06666666666666667,17,32
+best_parallel,original,stable_audio_open,815,0.9938650306748467,0.9987730061349693,4,0
+best_parallel,sunocaps,SunoCaps,256,0.73046875,0.48828125,2,64
+selected,aime,Suno v3,150,0.6666666666666666,0.58,7,20
+selected,aime,Suno v3.5,150,0.58,0.52,5,14
+selected,aime_extra_new_tags,Riffusion,315,0.08571428571428572,0.780952380952381,219,0
+selected,aime_extra_new_tags,Suno v3,315,0.6825396825396826,0.6,14,40
+selected,aime_extra_new_tags,Suno v3.5,315,0.6571428571428571,0.580952380952381,12,36
+selected,aime_extra_new_tags,Udio,315,0.07936507936507936,0.10793650793650794,19,10
+selected,aime_extra_shared_tags,Riffusion,185,0.08648648648648649,0.7837837837837838,129,0
+selected,aime_extra_shared_tags,Suno v3,35,0.6285714285714286,0.5428571428571428,4,7
+selected,aime_extra_shared_tags,Suno v3.5,35,0.5714285714285714,0.6,4,3
+selected,aime_extra_shared_tags,Udio,185,0.15675675675675677,0.12972972972972974,8,13
+selected,haim,ace_step_1_5,43,1.0,0.9767441860465116,0,1
+selected,haim,haim_musicgen,37,0.972972972972973,1.0,1,0
+selected,haim,jamendo,82,0.04878048780487805,0.036585365853658534,1,2
+selected,haim,lyria_pro3,300,0.19333333333333333,0.11666666666666667,6,29
+selected,level4,acestep15,61,1.0,1.0,0,0
+selected,level4,sa3_medium,61,0.6557377049180327,0.39344262295081966,0,16
+selected,level4,yue2,61,0.9344262295081968,0.8524590163934426,0,5
+selected,original,MusicGen_medium,815,0.9938650306748467,1.0,5,0
+selected,original,audioldm2,815,0.996319018404908,1.0,3,0
+selected,original,musicldm,815,0.9987730061349693,1.0,1,0
+selected,original,mustango,815,0.9950920245398773,1.0,4,0
+selected,original,real,780,0.0858974358974359,0.06666666666666667,17,32
+selected,original,stable_audio_open,815,0.9938650306748467,0.9987730061349693,4,0
+selected,sunocaps,SunoCaps,256,0.73046875,0.48828125,2,64

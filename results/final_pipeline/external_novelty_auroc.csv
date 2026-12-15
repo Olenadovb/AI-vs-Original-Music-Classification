@@ -1,0 +1,7 @@
+dataset,source,raw_novelty_auroc
+AIME,Suno v3,0.7552621676891615
+AIME,Suno v3.5,0.8297177914110428
+Level4,acestep15,0.8967474605249924
+Level4,sa3_medium,0.8896992859298
+Level4,yue2,0.7737544000804586
+SunoCaps,SunoCaps,0.8697076303680983
