@@ -2,7 +2,10 @@
 
 This file describes the datasets used in the project, their sources, terms of use, preprocessing, and organization.
 
-Raw audio, extracted features, and embeddings are stored separately and are not committed to the repository.
+Raw audio is not distributed through this repository.
+Precomputed acoustic features, audio embeddings, metadata,
+dataset splits, and manifests are available as a separate
+Kaggle dataset to facilitate reproducibility.
 
 ## Sources
 
@@ -17,7 +20,48 @@ Raw audio, extracted features, and embeddings are stored separately and are not 
 
 ## Dataset descriptions
 
-### FakeMusicCaps
+
+## Data acquisition and reproduction
+
+The project supports two approaches to data acquisition: using precomputed data artifacts or reproducing the preprocessing and feature extraction workflow from the original datasets.
+
+### Option 1: Precomputed data (recommended)
+
+To facilitate reproducibility and avoid computationally expensive feature extraction, prepared data artifacts are available on Kaggle:
+
+**[AI Music Origin Precomputed Embeddings](https://www.kaggle.com/datasets/olenadovbenchuk/ai-music-origin-precomputed-embeddings)**
+
+The dataset includes:
+
+- Dataset metadata and predefined train/validation/test splits.
+- Handcrafted acoustic features.
+- Precomputed CLAP, MERT, and MuQ embeddings.
+- External dataset manifests.
+- HAIM training-data expansion artifacts and group assignments.
+- Feature extraction environment metadata.
+
+To download and restore the prepared data, run the following commands from the project root:
+
+```
+pip install -r requirements.txt
+```
+Download the prepared data:
+```
+python scripts/download_prepared_data.py
+```
+
+The script downloads the specified dataset version, validates the required artifacts, and copies them into `data/interim/` without overwriting differing local files.
+
+Using precomputed artifacts is recommended for reproducing the classification, feature fusion, open-set detection, and generalization experiments without repeating embedding extraction.
+
+Original audio recordings are not included. Experiments involving raw audio analysis or audio transformations require additional audio acquisition.
+
+### Option 2: Reproduction from original datasets
+
+The original datasets can be obtained from the sources listed above. The following sections describe the available data acquisition and preparation procedures.
+
+
+#### FakeMusicCaps
 
 FakeMusicCaps is the primary dataset used for acoustic feature analysis, generator attribution, closed-set classification, and leave-one-generator-out experiments.
 
@@ -36,7 +80,7 @@ Generators:
 
 Each prompt has five generated versions, allowing comparisons between generators under shared musical descriptions.
 
-### MusicCaps
+#### MusicCaps
 
 MusicCaps contains 5,521 descriptions of human-made music associated with 10-second YouTube excerpts.
 
@@ -44,19 +88,19 @@ We use its captions and metadata to annotate FakeMusicCaps and its original audi
 
 After downloading and filtering the original audio, 5,210 real clips were retained. Each real clip was paired with one generated FakeMusicCaps clip sharing the same `track_id`, resulting in a balanced dataset of 10,420 samples.
 
-### SunoCaps
+#### SunoCaps
 
 SunoCaps contains 256 AI-generated tracks based on 64 MusicCaps entries, with four generated versions per entry.
 
 It is used to evaluate generalization to Suno, a generator absent from the original FakeMusicCaps training data.
 
-### AIME
+#### AIME
 
 The AI Music Evaluation Dataset contains 6,000 generated tracks from 12 models and services, together with 500 human-made MTG-Jamendo tracks.
 
 Selected subsets are used for external evaluation, including commercial generators such as Suno and Udio. The original evaluation subset and the expanded AIME subset are maintained separately. AIME samples are not used for model training or development.
 
-### HAIM
+#### HAIM
 
 The Human-AI Music Dataset contains music associated with different stages and degrees of AI involvement in music production.
 
@@ -69,7 +113,7 @@ The selected sources include:
 
 HAIM is used for training-data expansion and robustness experiments. Only selected subsets are downloaded.
 
-### Level4 evaluation set
+#### Level4 evaluation set
 
 Level4 is a separate external evaluation set containing 183 audio clips from three generators:
 
@@ -81,7 +125,7 @@ Level4 is a separate external evaluation set containing 183 audio clips from thr
 
 It is used exclusively for external generalization testing and is not included in training, hyperparameter tuning, or model selection.
 
-### Echoes
+#### Echoes
 
 Echoes is a music deepfake detection dataset containing 4,468 AI-generated tracks from 12 generation systems.
 
@@ -206,6 +250,10 @@ External evaluation data is kept separate from training and model selection.
 These directories are populated locally during data acquisition and preprocessing.
 
 ## Generated data artifacts
+
+The following tables describe the main artifacts used throughout
+the experiments. Prepared artifacts are distributed separately
+through the project's Kaggle dataset.
 
 ### FakeMusicCaps
 
