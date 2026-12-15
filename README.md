@@ -109,7 +109,7 @@ The model rarely confuses known generators with one another. Most attribution er
 
 The table shows reported end-to-end Unknown Recall across model iterations: the percentage of AI clips from outside the attribution classes that are correctly returned as Unknown AI.
 
-| Evaluation source | Initial (07) | Improved (08b) | Final (09b) |
+| Evaluation source | Initial (08) | Improved (08b) | Final (09b) |
 |---|---:|---:|---:|
 | SunoCaps | 0.39% | 33.59% | **40.63%** |
 | ACE-Step 1.5 | 18.03% | 47.54% | **81.97%** |
@@ -185,8 +185,9 @@ Notebooks are organized by experiment stage. When using prepared data, skip extr
 | Stage | Purpose |
 |---|---|
 | 01–04 | EDA, handcrafted features, embeddings, baseline classification and error analysis |
-| 05–07 | AI vs Real, unseen-generator experiments and hierarchical open-set classification |
-| 08a–08b | External embeddings, feature fusion, parallel classification and data expansion |
+| 05–06a | AI vs Real, unseen-generator experiments and external Suno study |
+| 07 | Feature fusion, representation comparison, cross-dataset and newer-generator generalization, and content-based error analysis |
+| 08–08b | Hierarchical open-set classification, external embeddings, feature fusion, parallel classification and data expansion |
 | 09a | Expanded HAIM embeddings |
 | 09b | Final model selection, controlled ablations and evaluation |
 | 09c | Frozen-model audio robustness and external evaluation on Echoes |
@@ -222,7 +223,7 @@ Notebook 09b can run locally on CPU with the required precomputed embeddings. It
 | Member | Responsibilities | Contribution |
 |---|---|---:|
 | Alina Bodnar ([@alinabodnarpn](https://github.com/alinabodnarpn)) | Handcrafted acoustic feature extraction, exploratory data analysis (EDA), feature group comparison, feature importance analysis, and AI vs Real classification | 33.33 % |
-| Sofia Vitchynkina ([@vitchynkinas](https://github.com/vitchynkinas)) | Baseline classification and evaluation using Logistic Regression, SVM, and k-NN across four audio representations and performance evaluation| 33.33 % |
+| Sofia Vitchynkina ([@vitchynkinas](https://github.com/vitchynkinas)) | Baseline classification and evaluation using Logistic Regression, SVM, and k-NN across four audio representations; feature fusion, quantitative representation comparison, cross-dataset, unseen- and newer-generator generalization, content-based error analysis | 33.33 % |
 | Olena Dovbenchuk ([@Olenadovb](https://github.com/Olenadovb)) | Dataset preparation, group-aware data splitting, CLAP, MERT and MuQ embeddings, PCA/UMAP visualization, and cross-model error analysis, open-set classification, feature fusion, data expansion, final pipeline development, external evaluation| 33.33 % |
 
 Mentor: Olesia Omelchuk
